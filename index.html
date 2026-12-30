@@ -1,0 +1,1903 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آرتزون | گالری سالن تاریک تابلوهای دست‌ساز پر طبیعی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gulzar&family=Noto+Nastaliq+Urdu:wght@500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            salon: {
+              bg: '#141413',
+              surface: '#1E1D1B',
+              elevated: '#262421',
+              text: '#E8E2D9',
+              muted: '#9A948C',
+              bronze: '#C5A47E',
+              bronzeDark: '#8C7355',
+              walnut: '#4A3525',
+            }
+          },
+          fontFamily: {
+            sans: ['Vazirmatn', 'system-ui', '-apple-system', 'Tahoma', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    html {
+      scroll-behavior: smooth;
+      background-color: #141413;
+      color: #E8E2D9;
+    }
+    body {
+      font-family: 'Vazirmatn', system-ui, -apple-system, Tahoma, sans-serif;
+      background-color: #141413;
+      color: #E8E2D9;
+      overflow-x: hidden;
+    }
+    .hairline {
+      border-color: rgba(232, 226, 217, 0.10);
+    }
+    .hairline-bronze {
+      border-color: rgba(197, 164, 126, 0.45);
+    }
+    .spotlight-bg {
+      background: radial-gradient(ellipse 65% 55% at 50% 0%, rgba(197, 164, 126, 0.16) 0%, rgba(20, 20, 19, 0) 75%);
+    }
+    .artwork-card .macro-img {
+      opacity: 0;
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .artwork-card:hover .macro-img {
+      opacity: 1;
+      transform: scale(1.04);
+    }
+    .artwork-card .main-img {
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .artwork-card:hover .main-img {
+      transform: scale(1.03);
+    }
+    .zoom-stage {
+      cursor: zoom-in;
+    }
+    .zoom-stage.zoomed {
+      cursor: zoom-out;
+    }
+    .zoom-stage img {
+      transition: transform 0.25s ease-out;
+    }
+    .fade-in {
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    input[type="range"].bronze-range {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(232, 226, 217, 0.18);
+      outline: none;
+    }
+    input[type="range"].bronze-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 15px;
+      height: 15px;
+      border-radius: 999px;
+      background: #C5A47E;
+      border: 2px solid #141413;
+      cursor: pointer;
+    }
+    .compare-slider-input {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: ew-resize;
+    }
+    .compare-slider-input::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 36px;
+      height: 36px;
+      background: transparent;
+    }
+    /* Nastaliq v2 — Nu-Minimal Gallery Typography with Protected Padding */
+    .font-art {
+      font-family: 'Gulzar', 'Noto Nastaliq Urdu', serif;
+      font-weight: 500;
+      line-height: 2.35;
+      padding-top: 0.22em;
+      padding-bottom: 0.38em;
+      overflow: visible;
+      letter-spacing: 0;
+      word-spacing: 0.12em;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-art-hero {
+      font-family: 'Gulzar', 'Noto Nastaliq Urdu', serif;
+      font-weight: 600;
+      line-height: 2.28;
+      padding-top: 0.25em;
+      padding-bottom: 0.45em;
+      overflow: visible;
+      word-spacing: 0.14em;
+      text-shadow: 0 6px 28px rgba(0, 0, 0, 0.45);
+      -webkit-font-smoothing: antialiased;
+    }
+    .nu-panel {
+      background-color: #191816;
+      border: 1px solid rgba(232, 226, 217, 0.08);
+      border-radius: 4px;
+    }
+    .nu-btn {
+      border-radius: 2px;
+      letter-spacing: 0.02em;
+    }
+  </style>
+</head>
+<body class="bg-salon-bg text-salon-text antialiased selection:bg-salon-bronze/30 selection:text-salon-text">
+
+<div style="background:#191816;border-bottom:1px solid rgba(197,164,126,0.22);padding:8px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px;font-family:Vazirmatn,sans-serif;font-size:12px;direction:rtl;">
+  <span style="color:#C5A47E;font-weight:600;">صفحه اصلی آرتزون</span>
+  <span style="color:rgba(232,226,217,0.2);">|</span>
+  <a href="shop.html" style="color:#E8E2D9;text-decoration:none;">گالری و فروشگاه</a>
+  <a href="studio.html" style="color:#E8E2D9;text-decoration:none;">استودیو تجسم روی دیوار (۲۰ دکوراسیون)</a>
+  <a href="product.html" style="color:#E8E2D9;text-decoration:none;">جزئیات اثر و گواهی اصالت</a>
+  <a href="checkout.html" style="color:#C5A47E;text-decoration:none;border:1px solid rgba(197,164,126,0.4);padding:2px 10px;border-radius:2px;">سبد خرید و تسویه‌حساب</a>
+</div>
+
+
+  <!-- Scroll Progress Hairline -->
+  <div class="fixed top-0 inset-x-0 z-50 h-[2px] bg-transparent pointer-events-none">
+    <div id="scrollProgress" class="h-full w-0 bg-gradient-to-l from-salon-bronze via-salon-bronze/80 to-salon-bronzeDark transition-all duration-100"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b hairline bg-salon-bg/92 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
+      <div class="flex items-center gap-2.5">
+        <button id="mobileMenuBtn" type="button" aria-label="منو" class="flex h-9 w-9 items-center justify-center rounded-full border hairline bg-salon-surface text-salon-muted transition hover:text-salon-text md:hidden">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+
+        <button id="brandHomeBtn" type="button" class="flex items-center gap-3 text-right group">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl border hairline-bronze/60 bg-salon-surface/90 p-1 transition group-hover:border-salon-bronze">
+            <img src="assets/web/logo_dark_icon.png" alt="لوگوی آرتزون" class="h-full w-auto object-contain" />
+          </span>
+          <div>
+            <span class="block text-sm font-medium tracking-widest text-salon-text sm:text-base">ARTEZONE</span>
+            <span class="block text-[11px] font-light text-salon-muted">آرتزون · گالری آثار دست‌ساز پر</span>
+          </div>
+        </button>
+      </div>
+
+      <nav class="hidden items-center gap-6 text-sm font-light text-salon-muted md:flex">
+        <button type="button" data-nav="hero" class="nav-link transition hover:text-salon-text">صفحه اصلی</button>
+        <button type="button" data-nav="collection" class="nav-link transition hover:text-salon-text">کلکسیون آثار</button>
+        <button type="button" data-nav="visualizerStudio" class="nav-link transition text-salon-bronze hover:text-salon-text">استودیو تجسم</button>
+        <button type="button" data-nav="craftCompare" class="nav-link transition hover:text-salon-text">جزئیات بافت</button>
+        <button type="button" data-nav="craft" class="nav-link transition hover:text-salon-text">اصالت</button>
+        <button type="button" data-nav="consult" class="nav-link transition hover:text-salon-text">مشاوره چیدمان</button>
+        <button type="button" data-nav="faq" class="nav-link transition hover:text-salon-text">سوالات متداول</button>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="openWishlistBtn" type="button" aria-label="علاقه‌مندی‌ها" class="relative flex h-9 items-center gap-1.5 rounded-full border hairline bg-salon-surface px-3 text-xs text-salon-text transition hover:border-salon-bronze/60">
+          <svg class="h-4 w-4 text-salon-bronze" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+          </svg>
+          <span id="wishlistBadge" class="text-[11px] text-salon-muted">۰</span>
+        </button>
+
+        <button id="openCartBtn" type="button" class="relative flex h-9 items-center gap-2 rounded-full border hairline bg-salon-surface px-3.5 text-xs text-salon-text transition hover:border-salon-bronze/60 sm:text-sm">
+          <svg class="h-4 w-4 text-salon-bronze" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z" />
+          </svg>
+          <span class="hidden sm:inline">سبد خرید</span>
+          <span id="cartBadge" class="flex h-5 min-w-[20px] items-center justify-center rounded-full bg-salon-bronze px-1.5 text-[11px] font-semibold text-salon-bg">۰</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Dropdown -->
+    <div id="mobileMenuDrawer" class="hidden border-t hairline bg-salon-surface/95 px-4 py-3 md:hidden">
+      <div class="flex flex-col gap-2 text-sm font-light text-salon-muted">
+        <button type="button" data-nav="hero" class="nav-link rounded-lg px-3 py-2 text-right transition hover:bg-salon-bg hover:text-salon-text">صفحه اصلی</button>
+        <button type="button" data-nav="collection" class="nav-link rounded-lg px-3 py-2 text-right transition hover:bg-salon-bg hover:text-salon-text">کلکسیون آثار</button>
+        <button type="button" data-nav="visualizerStudio" class="nav-link rounded-lg px-3 py-2 text-right text-salon-bronze transition hover:bg-salon-bg hover:text-salon-text">استودیو تجسم روی دیوار</button>
+        <button type="button" data-nav="craftCompare" class="nav-link rounded-lg px-3 py-2 text-right transition hover:bg-salon-bg hover:text-salon-text">مقایسه بافت ماکرو</button>
+        <button type="button" data-nav="craft" class="nav-link rounded-lg px-3 py-2 text-right transition hover:bg-salon-bg hover:text-salon-text">اصالت بافت</button>
+        <button type="button" data-nav="consult" class="nav-link rounded-lg px-3 py-2 text-right transition hover:bg-salon-bg hover:text-salon-text">مشاوره چیدمان</button>
+        <button type="button" data-nav="faq" class="nav-link rounded-lg px-3 py-2 text-right transition hover:bg-salon-bg hover:text-salon-text">سوالات متداول</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOME VIEW -->
+  <main id="homeView">
+    <!-- Hero Banner (16:9 Dark Gallery Wall) -->
+    <section id="hero" class="relative overflow-hidden border-b hairline">
+      <div class="relative mx-auto max-w-7xl">
+        <div class="relative min-h-[460px] w-full sm:min-h-[540px] lg:aspect-[16/9] lg:max-h-[700px]">
+          <img
+            src="assets/web/hero_banner.jpg"
+            alt="بنر سالن تاریک گالری آرتزون با تابلوی اوج طلایی"
+            class="h-full w-full object-cover object-left sm:object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-l from-salon-bg/92 via-salon-bg/55 to-transparent sm:from-salon-bg/85 sm:via-salon-bg/30 sm:to-transparent"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-salon-bg via-transparent to-salon-bg/30"></div>
+
+          <div class="absolute inset-0 flex items-center">
+            <div class="mx-auto w-full max-w-6xl px-6 py-12 sm:px-10 sm:py-16">
+              <div class="max-w-md sm:max-w-lg">
+                <p class="mb-5 inline-flex items-center gap-3 text-[11px] font-normal tracking-[0.16em] text-salon-bronze/90 sm:text-xs">
+                  <span class="h-px w-8 bg-salon-bronze/70"></span>
+                  کلکسیون دست‌ساز پر طبیعی
+                </p>
+                <h1 class="font-art-hero text-3xl text-salon-text sm:text-[46px] lg:text-[54px]">
+                  وقتی دیوار خانه<br />
+                  <span class="text-salon-bronze">نفس می‌کشد</span>
+                </h1>
+                <p class="mt-3 max-w-sm text-xs font-light leading-8 text-salon-muted sm:text-sm">
+                  آثار برجسته و دست‌ساز با پر طبیعی؛ طراحی‌شده برای فضاهای مدرن و آرام.
+                </p>
+                <div class="mt-9 flex flex-wrap items-center gap-4">
+                  <button id="heroExploreBtn" type="button" class="nu-btn border hairline-bronze bg-salon-bg/50 px-7 py-3.5 text-xs font-normal text-salon-text backdrop-blur-sm transition hover:bg-salon-bronze hover:text-salon-bg sm:text-sm">
+                    مشاهده کلکسیون
+                  </button>
+                  <button id="heroFeaturedBtn" type="button" class="px-2 py-3 text-xs font-light text-salon-bronze/90 underline-offset-8 transition hover:text-salon-text hover:underline sm:text-sm">
+                    مشاهده اثر شاخص «اوجِ طلایی» ←
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Collection Grid -->
+    <section id="collection" class="spotlight-bg py-20 sm:py-28">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-xs tracking-wider text-salon-bronze">کلکسیون منتخب گالری</p>
+            <h2 class="font-art mt-1 text-2xl leading-[2.1] text-salon-text sm:text-3xl">آثار برجسته و دست‌ساز</h2>
+          </div>
+
+          <!-- Room Filters -->
+          <div id="roomFilters" class="flex flex-wrap gap-2">
+            <button type="button" data-room="all" class="filter-btn rounded-full border hairline-bronze bg-salon-bronze/15 px-4 py-1.5 text-xs text-salon-bronze transition">همه فضاها</button>
+            <button type="button" data-room="living" class="filter-btn rounded-full border hairline bg-salon-surface px-4 py-1.5 text-xs text-salon-muted transition hover:text-salon-text">پذیرایی</button>
+            <button type="button" data-room="console" class="filter-btn rounded-full border hairline bg-salon-surface px-4 py-1.5 text-xs text-salon-muted transition hover:text-salon-text">ورودی و کنسول</button>
+            <button type="button" data-room="bedroom" class="filter-btn rounded-full border hairline bg-salon-surface px-4 py-1.5 text-xs text-salon-muted transition hover:text-salon-text">اتاق خواب</button>
+          </div>
+        </div>
+
+        <p class="mt-3 text-xs font-light text-salon-muted">
+          نکته تعاملی: موس را روی هر تابلو ببرید تا بافت ماکرو پرها نمایش داده شود، یا روی اثر کلیک کنید تا وارد صفحه محصول و آزمایشگاه دیوار و نور شوید.
+        </p>
+
+        <!-- Cards Container -->
+        <div id="catalogGrid" class="mt-8 grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- LIVE ROOM VISUALIZER STUDIO (8 Sofa & Lamp Mockups + Custom Wall) -->
+    <section id="visualizerStudio" class="border-t hairline bg-salon-surface/30 py-20 sm:py-28">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-xs tracking-wider text-salon-bronze">استودیو تجسم زنده در خانه</p>
+            <h2 class="font-art mt-1 text-2xl leading-[2.1] text-salon-text sm:text-3xl">تابلوی انتخابی را روی دکورهای واقعی ببینید</h2>
+            <p class="mt-1 text-xs font-light text-salon-muted sm:text-sm">
+              هر تابلو و رنگ پر را انتخاب کنید و در لحظه بالای ۸ سبک مبل و آباژور مختلف (یا عکس دیوار خانه خودتان) تجسم کنید.
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <label for="vizCustomWallInput" class="cursor-pointer rounded-full border hairline-bronze bg-salon-bronze/15 px-4 py-2 text-xs text-salon-bronze transition hover:bg-salon-bronze hover:text-salon-bg">
+              آپلود عکس دیوار خانه من
+            </label>
+            <input id="vizCustomWallInput" type="file" accept="image/*" class="hidden" />
+            <button id="vizResetWallBtn" type="button" class="hidden rounded-full border hairline bg-salon-bg px-3.5 py-2 text-xs text-salon-muted hover:text-salon-text">
+              بازگشت به موکاپ‌ها
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
+          <!-- Composite Live Room Canvas -->
+          <div class="lg:col-span-6">
+            <div id="vizStage" class="relative mx-auto aspect-[4/5] w-full max-w-lg overflow-hidden rounded-sm border hairline bg-salon-bg shadow-2xl">
+              <img id="vizRoomImg" src="" alt="فضای مبل و آباژور" class="h-full w-full object-cover" />
+              <!-- Warm Spotlight Overlay -->
+              <div id="vizSpotlight" class="pointer-events-none absolute inset-0 transition-opacity duration-200" style="background: radial-gradient(ellipse 64% 52% at 50% 10%, rgba(245, 222, 192, 0.28) 0%, rgba(20, 20, 19, 0) 72%); opacity: 0.45;"></div>
+
+              <!-- Hanging Cropped Artwork Frame -->
+              <div id="vizArtWrapper" class="pointer-events-none absolute left-1/2 -translate-x-1/2 -translate-y-1/2 transition-all duration-300" style="top: 39%; width: 44%;">
+                <div id="vizArtFrame" class="overflow-hidden transition-all duration-300" style="box-shadow: 0 24px 48px rgba(0,0,0,0.78), 0 8px 18px rgba(0,0,0,0.55); border: 2px solid rgba(255,255,255,0.06);">
+                  <img id="vizArtImg" src="" alt="تابلو روی دیوار" class="block h-auto w-full" />
+                </div>
+              </div>
+
+              <!-- Live Status Pill -->
+              <div id="vizStatusPill" class="pointer-events-none absolute bottom-3.5 right-3.5 rounded-full border hairline bg-salon-bg/80 px-3.5 py-1.5 text-[11px] text-salon-text backdrop-blur-md"></div>
+            </div>
+          </div>
+
+          <!-- Visualizer Controls & 8-Room Selector -->
+          <div class="lg:col-span-6 space-y-5">
+            <!-- Artwork & Color Row -->
+            <div class="rounded-2xl border hairline bg-salon-bg/75 p-4 space-y-4">
+              <div>
+                <span class="mb-2 block text-xs font-medium text-salon-text">۱. انتخاب اثر هنری</span>
+                <div id="vizArtButtons" class="grid grid-cols-3 gap-2"></div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div>
+                  <span class="mb-2 block text-xs font-medium text-salon-text">۲. رنگ پر طبیعی</span>
+                  <div id="vizColorButtons" class="grid grid-cols-2 gap-2"></div>
+                </div>
+                <div>
+                  <span class="mb-2 block text-xs font-medium text-salon-text">۳. سایز روی دیوار</span>
+                  <div id="vizSizeButtons" class="grid grid-cols-3 gap-1.5"></div>
+                </div>
+              </div>
+
+              <!-- Height & Light Sliders -->
+              <div class="grid grid-cols-1 gap-3 border-t hairline pt-3.5 sm:grid-cols-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[11px] text-salon-muted whitespace-nowrap">ارتفاع نصب</span>
+                  <input id="vizHeightRange" type="range" min="24" max="50" value="38" class="bronze-range w-28" />
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[11px] text-salon-muted whitespace-nowrap">نور موضعی</span>
+                  <input id="vizLightRange" type="range" min="0" max="100" value="45" class="bronze-range w-28" />
+                </div>
+              </div>
+            </div>
+
+            <!-- 8 Real Sofa & Lamp Mockup Thumbnails -->
+            <div class="rounded-2xl border hairline bg-salon-bg/75 p-4">
+              <div class="mb-3 flex items-center justify-between">
+                <span class="text-xs font-medium text-salon-text">۴. انتخاب دکور مبل و آباژور (۸ فضای آماده)</span>
+                <span id="vizRoomNameLabel" class="text-[11px] text-salon-bronze"></span>
+              </div>
+              <div id="vizRoomGrid" class="grid grid-cols-4 gap-2.5"></div>
+            </div>
+
+            <!-- Direct Actions from Studio -->
+            <div class="flex flex-wrap gap-3">
+              <button id="vizAddCartBtn" type="button" class="flex-1 border hairline-bronze bg-salon-bronze px-5 py-3 text-xs font-medium text-salon-bg transition hover:bg-salon-bronze/90 sm:text-sm">
+                افزودن همین ترکیب به سبد خرید
+              </button>
+              <button id="vizGoProductBtn" type="button" class="border hairline bg-salon-surface px-5 py-3 text-xs text-salon-text transition hover:border-salon-bronze/60 sm:text-sm">
+                جزئیات کامل محصول ←
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Editorial Split-Slider: Room View vs Macro Craftsmanship -->
+    <section id="craftCompare" class="border-t hairline bg-salon-bg py-20 sm:py-28">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <p class="text-xs tracking-wider text-salon-bronze">مقایسه زنده جزئیات</p>
+            <h2 class="font-art mt-2 text-2xl leading-[2.15] text-salon-text sm:text-3xl">
+              از جلوه کلِ دیوار تا ظرافت پرهای دست‌چین
+            </h2>
+            <p class="mt-3 text-sm font-light leading-8 text-salon-muted">
+              نوار برنزی روی تصویر را به چپ و راست بکشید تا هم‌زمان حضور اثر در دکور واقعی و عمق سه‌بعدی بافت پرها را در نمای ماکرو مقایسه کنید.
+            </p>
+
+            <!-- Artwork Selector for Split Slider -->
+            <div id="compareTabs" class="mt-6 flex flex-col gap-2.5"></div>
+
+            <button id="compareOpenProductBtn" type="button" class="mt-6 inline-flex items-center gap-2 border hairline-bronze bg-salon-surface px-5 py-2.5 text-xs text-salon-bronze transition hover:bg-salon-bronze hover:text-salon-bg">
+              <span>تست این اثر روی دیوار خانه شما</span>
+              <span>←</span>
+            </button>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="relative mx-auto max-w-lg overflow-hidden rounded-2xl border hairline bg-salon-surface shadow-2xl">
+              <div id="compareStage" class="relative aspect-[4/5] w-full select-none overflow-hidden" dir="ltr">
+                <!-- Base Image: Room Mockup -->
+                <img id="compareBaseImg" src="" alt="نمای فضا" class="h-full w-full object-cover" />
+                <!-- Top Clipped Image: Macro Texture -->
+                <div id="compareClipWrap" class="absolute inset-0 overflow-hidden" style="clip-path: inset(0 50% 0 0);">
+                  <img id="compareOverlayImg" src="" alt="نمای ماکرو" class="h-full w-full object-cover" />
+                </div>
+
+                <!-- Vertical Bronze Divider Line & Handle -->
+                <div id="compareDivider" class="pointer-events-none absolute inset-y-0 w-[2px] bg-salon-bronze shadow-[0_0_16px_rgba(197,164,126,0.75)]" style="left: 50%;">
+                  <div class="absolute top-1/2 left-1/2 flex h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border hairline-bronze bg-salon-bg/90 text-salon-bronze shadow-lg backdrop-blur-md">
+                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 15 12 18.75 15.75 15m-7.5-6L12 5.25 15.75 9" transform="rotate(90 12 12)" />
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- Labels -->
+                <span class="pointer-events-none absolute top-3.5 left-3.5 rounded-full border hairline-bronze bg-salon-bg/80 px-3 py-1 text-[11px] text-salon-bronze backdrop-blur-md">نمای ماکرو بافت</span>
+                <span class="pointer-events-none absolute top-3.5 right-3.5 rounded-full border hairline bg-salon-bg/80 px-3 py-1 text-[11px] text-salon-text backdrop-blur-md">نمای فضای خانه</span>
+
+                <!-- Accessible Range Input covering the stage -->
+                <input id="compareRange" type="range" min="5" max="95" value="50" aria-label="اسلایدر مقایسه نمای فضا و بافت ماکرو" class="compare-slider-input absolute inset-0 h-full w-full opacity-0" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship & Trust Strip -->
+    <section id="craft" class="border-y hairline bg-salon-surface/35 py-20 sm:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-10 max-w-xl">
+          <p class="text-xs text-salon-bronze">استاندارد گالری آرتزون</p>
+          <h2 class="font-art mt-1 text-2xl leading-[2.15] text-salon-text sm:text-3xl">چرا هر تابلو مثل یک مجسمه دیواری است؟</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div class="rounded-2xl border hairline bg-salon-bg/70 p-6">
+            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full border hairline-bronze text-salon-bronze">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z" />
+              </svg>
+            </div>
+            <h3 class="text-base font-medium text-salon-text">یکتایی کار دست</h3>
+            <p class="mt-2 text-sm font-light leading-7 text-salon-muted">
+              به‌دلیل استفاده از پرهای طبیعی و چیدمان دستی، ریزه‌کاری و بافت هر تابلو کاملاً منحصربه‌فرد است و هیچ دو اثری صددرصد تکراری نیستند.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border hairline bg-salon-bg/70 p-6">
+            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full border hairline-bronze text-salon-bronze">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75h16.5v16.5H3.75V3.75Zm3 3h10.5v10.5H6.75V6.75Z" />
+              </svg>
+            </div>
+            <h3 class="text-base font-medium text-salon-text">قاب عمیق نمایشگاهی</h3>
+            <p class="mt-2 text-sm font-light leading-7 text-salon-muted">
+              قاب مشکی مات با عمق استاندارد (Shadow Box) برای محافظت کامل از فرم سه‌بعدی پرها و ایجاد سایه‌روشن طبیعی زیر نور موضعی.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border hairline bg-salon-bg/70 p-6">
+            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full border hairline-bronze text-salon-bronze">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5 12 12.75 3 7.5m18 0-9-5.25L3 7.5m18 0v9l-9 5.25M3 7.5v9l9 5.25m0-9v9" />
+              </svg>
+            </div>
+            <h3 class="text-base font-medium text-salon-text">بسته‌بندی و ارسال امن</h3>
+            <p class="mt-2 text-sm font-light leading-7 text-salon-muted">
+              ارسال در باکس اختصاصی ضدضربه با محافظت چندلایه و تضمین تحویل کاملاً سالم تا درب منزل شما.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Styling Consultation Section -->
+    <section id="consult" class="py-20 sm:py-28">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <div class="rounded-3xl border hairline bg-salon-surface p-6 sm:p-10">
+          <div class="max-w-xl">
+            <p class="text-xs text-salon-bronze">مشاوره اختصاصی دکوراسیون</p>
+            <h2 class="font-art mt-1 text-xl leading-[2.15] text-salon-text sm:text-2xl">مطمئن نیستید کدام سایز با دیوار شما هماهنگ است؟</h2>
+            <p class="mt-2 text-sm font-light leading-7 text-salon-muted">
+              مشخصات دیوار و فضای خانه‌تان را بنویسید تا بهترین سایز، رنگ قاب و چیدمان نور را پیشنهاد دهیم.
+            </p>
+          </div>
+
+          <form id="consultForm" class="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div>
+              <label for="consultRoom" class="mb-1.5 block text-xs text-salon-muted">فضای مورد نظر</label>
+              <select id="consultRoom" class="w-full rounded-xl border hairline bg-salon-bg px-4 py-3 text-sm text-salon-text outline-none focus:border-salon-bronze">
+                <option value="پذیرایی (بالای مبل)">پذیرایی (بالای مبل)</option>
+                <option value="ورودی و بالای کنسول">ورودی و بالای کنسول</option>
+                <option value="اتاق خواب (بالای تخت)">اتاق خواب (بالای تخت)</option>
+                <option value="فضای کاری یا گالری شخصی">فضای کاری یا گالری شخصی</option>
+              </select>
+            </div>
+            <div>
+              <label for="consultWidth" class="mb-1.5 block text-xs text-salon-muted">عرض تقریبی دیوار یا مبل (سانتی‌متر)</label>
+              <input id="consultWidth" type="number" min="60" max="600" placeholder="مثلاً ۲۲۰" class="w-full rounded-xl border hairline bg-salon-bg px-4 py-3 text-sm text-salon-text placeholder-salon-muted/60 outline-none focus:border-salon-bronze" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="consultNote" class="mb-1.5 block text-xs text-salon-muted">رنگ دیوار و سبک دکور (اختیاری)</label>
+              <input id="consultNote" type="text" placeholder="مثلاً دیوار طوسی روشن، مبل کرم، نور گرم..." class="w-full rounded-xl border hairline bg-salon-bg px-4 py-3 text-sm text-salon-text placeholder-salon-muted/60 outline-none focus:border-salon-bronze" />
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4 sm:col-span-2 pt-2">
+              <button type="submit" class="border hairline-bronze bg-salon-bronze px-7 py-3 text-sm font-medium text-salon-bg transition hover:bg-salon-bronze/90">
+                دریافت پیشنهاد سایز و چیدمان
+              </button>
+              <span id="consultResult" class="text-xs font-light text-salon-bronze"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collector FAQ Accordion -->
+    <section id="faq" class="border-t hairline bg-salon-surface/35 py-14 sm:py-16">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <div class="mb-8">
+          <p class="text-xs text-salon-bronze">راهنمای کلکسیونرها</p>
+          <h2 class="font-art mt-1 text-2xl leading-[2.15] text-salon-text">سوالات متداول درباره آثار پر طبیعی</h2>
+        </div>
+        <div id="faqList" class="space-y-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PRODUCT DETAIL VIEW -->
+  <section id="productView" class="hidden fade-in pb-20 pt-8">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <!-- Breadcrumb & Back -->
+      <div class="mb-7 flex flex-wrap items-center justify-between gap-3 border-b hairline pb-4">
+        <button id="backToHomeBtn" type="button" class="inline-flex items-center gap-2 text-sm font-light text-salon-bronze transition hover:text-salon-text">
+          <span>→</span>
+          <span>بازگشت به کلکسیون گالری</span>
+        </button>
+        <div id="productBreadcrumb" class="text-xs text-salon-muted"></div>
+      </div>
+
+      <div class="grid grid-cols-1 gap-10 lg:grid-cols-12">
+        <!-- Gallery Column (Right in RTL) -->
+        <div class="lg:col-span-7">
+          <!-- Mode Tabs -->
+          <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-stage="room" class="stage-tab rounded-full border hairline-bronze bg-salon-bronze/15 px-4 py-1.5 text-xs text-salon-bronze transition">نمای فضای خانه</button>
+              <button type="button" data-stage="macro" class="stage-tab rounded-full border hairline bg-salon-surface px-4 py-1.5 text-xs text-salon-muted transition hover:text-salon-text">نمای ماکرو (بافت پر)</button>
+              <button type="button" data-stage="scale" class="stage-tab rounded-full border hairline bg-salon-surface px-4 py-1.5 text-xs text-salon-muted transition hover:text-salon-text">آزمایشگاه دیوار و سایز</button>
+            </div>
+            <button id="toggleZoomBtn" type="button" class="inline-flex items-center gap-1.5 rounded-full border hairline bg-salon-surface px-3 py-1.5 text-xs text-salon-muted transition hover:border-salon-bronze/50 hover:text-salon-text">
+              <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
+              </svg>
+              <span id="zoomBtnText">بزرگ‌نمایی بافت</span>
+            </button>
+          </div>
+
+          <!-- Image Stage -->
+          <div id="imageStage" class="zoom-stage relative aspect-[4/5] w-full overflow-hidden rounded-sm border hairline bg-salon-surface">
+            <img id="stageImg" src="" alt="" class="h-full w-full object-cover" />
+            <div id="stageBadge" class="pointer-events-none absolute bottom-4 right-4 rounded-full border hairline bg-salon-bg/80 px-3.5 py-1.5 text-xs text-salon-text backdrop-blur-md"></div>
+          </div>
+
+          <!-- Interactive Wall & Light Studio Stage -->
+          <div id="scaleStage" class="hidden space-y-3">
+            <div id="wallCanvas" class="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border hairline p-6 transition-colors duration-300" style="background-color: #141413; background-size: cover; background-position: center;">
+              <!-- Live Overhead Spotlight Overlay -->
+              <div id="wallSpotlightLayer" class="pointer-events-none absolute inset-0 transition-opacity duration-200" style="background: radial-gradient(ellipse 68% 58% at 50% 0%, rgba(245, 222, 192, 0.34) 0%, rgba(20, 20, 19, 0) 75%);"></div>
+
+              <div class="relative flex h-full flex-col items-center justify-between">
+                <div class="rounded-full border hairline bg-salon-bg/75 px-4 py-1.5 text-center backdrop-blur-md">
+                  <p id="scaleReadout" class="text-xs font-medium text-salon-text"></p>
+                </div>
+
+                <!-- Scaled Artwork Frame -->
+                <div class="flex flex-1 flex-col items-center justify-center w-full">
+                  <div class="relative flex flex-col items-center">
+                    <div class="mb-2 flex w-full items-center justify-center gap-2 text-[11px] text-salon-bronze drop-shadow">
+                      <span class="h-px flex-1 bg-salon-bronze/70"></span>
+                      <span id="dimWidthLabel" class="rounded bg-salon-bg/70 px-2 py-0.5 backdrop-blur-xs">۸۰ سم</span>
+                      <span class="h-px flex-1 bg-salon-bronze/70"></span>
+                    </div>
+                    <div id="scaleArtworkBox" class="relative overflow-hidden shadow-[0_24px_48px_rgba(0,0,0,0.75)] transition-all duration-300" style="border: 7px solid #111110;">
+                      <img id="scaleThumbImg" src="" alt="" class="h-full w-full object-cover" />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Minimalist Furniture Silhouette -->
+                <div id="furnitureWrap" class="w-full max-w-[84%] pt-4">
+                  <div id="furnitureSilhouette" class="mx-auto h-14 w-full rounded-t-xl border hairline bg-salon-surface/90 relative backdrop-blur-xs">
+                    <div class="absolute inset-x-4 top-2 h-8 rounded-t-lg border-t border-x hairline bg-salon-elevated/70"></div>
+                  </div>
+                  <div class="mt-2 flex items-center justify-between rounded-full bg-salon-bg/75 px-3 py-1 text-[11px] text-salon-muted backdrop-blur-md">
+                    <span id="furnitureRefLabel">عرض مرجع مبل: ۲۰۰ سانتی‌متر</span>
+                    <span id="scaleFrameLabel" class="text-salon-bronze"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Wall Studio Controls Panel -->
+            <div class="rounded-2xl border hairline bg-salon-surface p-4 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <span class="block text-xs font-medium text-salon-text">رنگ دیوار خانه شما</span>
+                  <span class="text-[11px] text-salon-muted">رنگ دیوار را عوض کنید یا عکس دیوار خودتان را آپلود کنید</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <label for="wallPhotoInput" class="cursor-pointer rounded-full border hairline-bronze bg-salon-bronze/15 px-3.5 py-1.5 text-[11px] text-salon-bronze transition hover:bg-salon-bronze hover:text-salon-bg">
+                    آپلود عکس دیوار من
+                  </label>
+                  <input id="wallPhotoInput" type="file" accept="image/*" class="hidden" />
+                  <button id="resetWallPhotoBtn" type="button" class="hidden rounded-full border hairline bg-salon-bg px-3 py-1.5 text-[11px] text-salon-muted hover:text-salon-text">
+                    حذف عکس دیوار
+                  </button>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4">
+                <div id="wallColorSwatches" class="flex flex-wrap items-center gap-2"></div>
+
+                <div class="flex items-center gap-2.5 min-w-[170px]">
+                  <span class="text-[11px] text-salon-muted whitespace-nowrap">نور موضعی</span>
+                  <input id="spotlightRange" type="range" min="0" max="100" value="75" class="bronze-range w-24 sm:w-28" />
+                  <span id="spotlightVal" class="w-8 text-[11px] text-salon-bronze text-left">۷۵٪</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2 border-t hairline pt-3">
+                <span class="text-[11px] text-salon-muted ml-1">مبلمان مرجع:</span>
+                <button type="button" data-furniture="sofa" class="furn-btn rounded-full border hairline-bronze bg-salon-bronze/15 px-3 py-1 text-[11px] text-salon-bronze">مبل (۲۰۰ سم)</button>
+                <button type="button" data-furniture="console" class="furn-btn rounded-full border hairline bg-salon-bg px-3 py-1 text-[11px] text-salon-muted hover:text-salon-text">کنسول (۱۶۰ سم)</button>
+                <button type="button" data-furniture="bed" class="furn-btn rounded-full border hairline bg-salon-bg px-3 py-1 text-[11px] text-salon-muted hover:text-salon-text">تخت مستر (۱۸۰ سم)</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Thumbnail Switcher -->
+          <div class="mt-4 grid grid-cols-3 gap-3">
+            <button type="button" data-stage="room" class="thumb-btn overflow-hidden rounded-xl border hairline-bronze bg-salon-surface transition">
+              <img id="thumbRoom" src="" alt="نمای فضا" class="aspect-[4/3] w-full object-cover" />
+              <span class="block py-1.5 text-center text-[11px] text-salon-muted">نمای فضای خانه</span>
+            </button>
+            <button type="button" data-stage="macro" class="thumb-btn overflow-hidden rounded-xl border hairline bg-salon-surface transition hover:border-salon-bronze/50">
+              <img id="thumbMacro" src="" alt="نمای ماکرو" class="aspect-[4/3] w-full object-cover" />
+              <span class="block py-1.5 text-center text-[11px] text-salon-muted">بافت نزدیک (ماکرو)</span>
+            </button>
+            <button type="button" data-stage="scale" class="thumb-btn flex flex-col items-center justify-center rounded-xl border hairline bg-salon-surface p-3 transition hover:border-salon-bronze/50">
+              <svg class="h-6 w-6 text-salon-bronze" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" />
+              </svg>
+              <span class="mt-2 text-center text-[11px] text-salon-muted">آزمایشگاه دیوار و نور</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Info & Configurator Column (Left in RTL) -->
+        <div class="lg:col-span-5">
+          <div class="flex items-center justify-between gap-2">
+            <span id="pRoomTag" class="inline-block rounded-full border hairline-bronze bg-salon-bronze/10 px-3 py-1 text-xs text-salon-bronze"></span>
+            <button id="pWishlistBtn" type="button" class="inline-flex items-center gap-1.5 rounded-full border hairline bg-salon-surface px-3 py-1 text-xs text-salon-muted transition hover:border-salon-bronze/60 hover:text-salon-text">
+              <span id="pWishlistIcon">♡</span>
+              <span id="pWishlistText">ذخیره اثر</span>
+            </button>
+          </div>
+
+          <h1 id="pTitle" class="font-art mt-3 text-3xl text-salon-text sm:text-4xl"></h1>
+          <p id="pSubtitle" class="mt-1 text-sm font-light text-salon-muted"></p>
+
+          <div class="mt-5 flex items-baseline justify-between border-y hairline py-4">
+            <div>
+              <span id="pPrice" class="text-2xl font-medium text-salon-text"></span>
+              <span class="mr-1.5 text-xs text-salon-muted">تومان</span>
+            </div>
+            <span class="text-[11px] text-salon-muted">قیمت نمونه نمایشگاهی</span>
+          </div>
+
+          <p id="pDescription" class="mt-5 text-sm font-light leading-8 text-salon-text/90"></p>
+
+          <div class="mt-4 rounded-xl border hairline bg-salon-surface/70 p-3.5 text-xs font-light leading-6 text-salon-muted">
+            <span class="font-medium text-salon-bronze">بهترین فضا:</span>
+            <span id="pBestSpace"></span>
+          </div>
+
+          <!-- Feather Color Selector -->
+          <div class="mt-6">
+            <div class="mb-2.5 flex items-center justify-between">
+              <span class="text-xs font-medium text-salon-text">انتخاب رنگ پر طبیعی</span>
+              <span class="text-[11px] text-salon-muted">قابل سفارش در هر دو طیف</span>
+            </div>
+            <div id="featherColorOptions" class="grid grid-cols-2 gap-2.5"></div>
+          </div>
+
+          <!-- Size Selector -->
+          <div class="mt-6">
+            <div class="mb-2.5 flex items-center justify-between">
+              <span class="text-xs font-medium text-salon-text">انتخاب ابعاد تابلو</span>
+              <span class="text-[11px] text-salon-muted">تغییر سایز، پیش‌نمایش دیوار را به‌روز می‌کند</span>
+            </div>
+            <div id="sizeOptions" class="grid grid-cols-3 gap-2.5"></div>
+          </div>
+
+          <!-- Frame Selector -->
+          <div class="mt-6">
+            <span class="mb-2.5 block text-xs font-medium text-salon-text">انتخاب رنگ قاب نمایشگاهی</span>
+            <div id="frameOptions" class="grid grid-cols-3 gap-2.5"></div>
+          </div>
+
+          <!-- Decor Color Harmony Palette -->
+          <div class="mt-6 rounded-2xl border hairline bg-salon-surface p-4">
+            <div class="mb-3 flex items-center justify-between">
+              <span class="text-xs font-medium text-salon-text">پالت دکور هماهنگ با این اثر</span>
+              <span class="text-[11px] text-salon-muted">کلیک برای کپی کد رنگ</span>
+            </div>
+            <div id="paletteSwatches" class="grid grid-cols-4 gap-2"></div>
+          </div>
+
+          <!-- Add to Cart & Live Visualizer CTAs -->
+          <div class="mt-7 flex flex-col gap-2.5">
+            <button id="addToCartBtn" type="button" class="w-full border hairline-bronze bg-salon-bronze py-3.5 text-sm font-medium text-salon-bg transition hover:bg-salon-bronze/90">
+              افزودن به سبد خرید
+            </button>
+            <button id="productVisualizeBtn" type="button" class="w-full border hairline-bronze bg-salon-surface py-3 text-xs font-normal text-salon-bronze transition hover:bg-salon-bronze/15 sm:text-sm">
+              تجسم این تابلو روی ۸ دکور مبل و آباژور ←
+            </button>
+          </div>
+
+          <!-- Shared Trust Bullets -->
+          <ul class="mt-6 space-y-2.5 border-t hairline pt-5 text-xs font-light text-salon-muted">
+            <li class="flex items-start gap-2">
+              <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-salon-bronze"></span>
+              <span><strong class="font-normal text-salon-text">یکتایی کار دست:</strong> چیدمان دستی پرهای طبیعی با بافت منحصربه‌فرد.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-salon-bronze"></span>
+              <span><strong class="font-normal text-salon-text">قاب عمیق Shadow Box:</strong> محافظت کامل از برجستگی سه‌بعدی اثر.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-salon-bronze"></span>
+              <span><strong class="font-normal text-salon-text">ارسال امن:</strong> بسته‌بندی اختصاصی ضدضربه تا تحویل سالم درب منزل.</span>
+            </li>
+          </ul>
+
+          <!-- Printed Authenticity Certificate Card (Light Logo) -->
+          <div class="mt-6 flex items-center gap-4 rounded-2xl border hairline-bronze/40 bg-[#F4F1EB] p-4 text-[#1E1D1B] shadow-lg">
+            <img src="assets/web/logo_light_full.jpg" alt="لوگوی روشن آرتزون روی شناسنامه اثر" class="h-16 w-16 shrink-0 rounded-lg object-contain bg-[#F4F1EB]" />
+            <div class="min-w-0">
+              <span class="block text-[10px] font-semibold tracking-wider text-[#8C7355]">CERTIFICATE OF AUTHENTICITY</span>
+              <h4 class="mt-0.5 text-xs font-semibold text-[#1E1D1B]">شناسنامه اصالت اثر همراه بسته‌بندی</h4>
+              <p class="mt-1 text-[11px] leading-5 text-[#5A5650]">هر تابلو با کارت چاپ‌شده رسمی آرتزون، کد اختصاصی اثر و راهنمای نگهداری پر طبیعی ارسال می‌شود.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other Artworks Quick Switch -->
+      <div class="mt-16 border-t hairline pt-10">
+        <h3 class="mb-6 text-lg font-light text-salon-text">سایر آثار این کلکسیون</h3>
+        <div id="relatedGrid" class="grid grid-cols-1 gap-6 sm:grid-cols-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t hairline bg-salon-bg py-12 text-center text-xs font-light text-salon-muted">
+    <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4">
+      <div class="overflow-hidden rounded-2xl border hairline bg-[#22211F] px-6 py-3">
+        <img src="assets/web/logo_dark_full.jpg" alt="لوگوی رسمی آرتزون" class="h-20 w-auto object-contain" />
+      </div>
+      <p>آرتزون — گالری آثار دست‌ساز پر طبیعی در دو طیف کرم طلایی و سفید استخوانی</p>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Wishlist Drawer -->
+  <div id="wishlistOverlay" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs">
+    <div class="fixed inset-y-0 left-0 flex w-full max-w-md flex-col border-r hairline bg-salon-surface shadow-2xl">
+      <div class="flex items-center justify-between border-b hairline px-5 py-4">
+        <h2 class="text-base font-medium text-salon-text">آثار ذخیره‌شده شما</h2>
+        <button id="closeWishlistBtn" type="button" class="rounded-full border hairline p-1.5 text-salon-muted transition hover:text-salon-text">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="wishlistItems" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div id="cartOverlay" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs">
+    <div class="fixed inset-y-0 left-0 flex w-full max-w-md flex-col border-r hairline bg-salon-surface shadow-2xl">
+      <div class="flex items-center justify-between border-b hairline px-5 py-4">
+        <h2 class="text-base font-medium text-salon-text">سبد خرید گالری</h2>
+        <button id="closeCartBtn" type="button" class="rounded-full border hairline p-1.5 text-salon-muted transition hover:text-salon-text">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="cartItems" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+
+      <div class="border-t hairline bg-salon-bg/80 p-5">
+        <div class="mb-4 flex items-center justify-between text-sm">
+          <span class="text-salon-muted">جمع کل (نمونه)</span>
+          <span id="cartTotal" class="font-medium text-salon-text">۰ تومان</span>
+        </div>
+        <button id="checkoutBtn" type="button" class="w-full border hairline-bronze bg-salon-bronze py-3 text-sm font-medium text-salon-bg transition hover:bg-salon-bronze/90 disabled:opacity-40">
+          ثبت سفارش نمایشی
+        </button>
+        <p id="checkoutMsg" class="mt-2.5 text-center text-xs text-salon-bronze"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 translate-y-4 rounded-full border hairline-bronze bg-salon-elevated px-5 py-2.5 text-xs text-salon-text opacity-0 shadow-xl transition-all duration-300"></div>
+
+  <script>
+    const ARTWORKS = [
+      {
+        id: 'golden-ascent',
+        title: 'اوجِ طلایی',
+        subtitle: 'بال‌های پر دست‌ساز — قاب مربعی',
+        defaultFeatherColor: 'cream-gold',
+        roomKey: 'living',
+        roomLabel: 'پذیرایی و نشیمن',
+        mainImg: 'assets/web/art1_main.jpg',
+        colorImgs: { 'cream-gold': 'assets/web/art1_main.jpg', 'bone-white': 'assets/web/art1_white.jpg' },
+        cutoutImgs: { 'cream-gold': 'assets/web/cut_art1_gold.jpg', 'bone-white': 'assets/web/cut_art1_white.jpg' },
+        isHorizontal: false,
+        macroImg: 'assets/web/art1_macro.jpg',
+        description: 'این اثر با چیدمان لایه‌به‌لایه و کاملاً دست‌سازِ پرهای طبیعی در طیف کرم و طلایی شامپاینی، حسی از حرکت و شکوه را به دیوار می‌بخشد. قرارگیری این بافت سه‌بعدی روی پس‌زمینه مشکی مات، باعث می‌شود با هر تغییر نور در طول روز—به‌ویژه زیر نور موضعی عصرگاهی—سایه‌روشن‌های عمیق و زنده روی پرها شکل بگیرد. «اوجِ طلایی» به‌تنهایی نقطه کانونی نشیمن می‌شود و فضا را گرم، باوقار و گالری‌طور می‌کند.',
+        bestSpace: 'دیوار اصلی پذیرایی بالای مبل مینیمال یا دیوار شاخص کنار نورپردازی گرم.',
+        sizes: [
+          { id: '60x60', label: '۶۰×۶۰ سم', wCm: 60, hCm: 60, price: 6800000 },
+          { id: '80x80', label: '۸۰×۸۰ سم', wCm: 80, hCm: 80, price: 9400000 },
+          { id: '100x100', label: '۱۰۰×۱۰۰ سم', wCm: 100, hCm: 100, price: 12900000 },
+        ],
+        palette: [
+          { name: 'زغالی عمیق', hex: '#141413' },
+          { name: 'شامپاینی گرم', hex: '#D8C39E' },
+          { name: 'چوب گردو', hex: '#4A3525' },
+          { name: 'کتان بژ', hex: '#C8BEB0' },
+        ]
+      },
+      {
+        id: 'halo-of-silence',
+        title: 'هاله سکوت',
+        subtitle: 'دایره پر دست‌ساز — قاب مربعی',
+        defaultFeatherColor: 'bone-white',
+        roomKey: 'console',
+        roomLabel: 'ورودی و بالای کنسول',
+        mainImg: 'assets/web/art2_main.jpg',
+        colorImgs: { 'cream-gold': 'assets/web/art2_gold.jpg', 'bone-white': 'assets/web/art2_main.jpg' },
+        cutoutImgs: { 'cream-gold': 'assets/web/cut_art2_gold.jpg', 'bone-white': 'assets/web/cut_art2_white.jpg' },
+        isHorizontal: false,
+        macroImg: 'assets/web/art2_macro.jpg',
+        description: 'هندسه شعاعی و متقارنِ صدها پر سفید طبیعی گرد یک مرکز تاریک، تعادلی کم‌نظیر میان لطافت بافت و نظم معماری می‌سازد. «هاله سکوت» به‌دلیل فرم دایره‌ای و تضاد چشم‌نواز سفید عاجی با قاب مشکی مات، خشکی خطوط راست در دکوراسیون مدرن را می‌شکند و به فضا آرامش و عمق بصری می‌دهد. هر پر با دست و با زاویه دقیق جای‌گذاری شده تا برجستگی اثر از نمای نزدیک هم مثل یک مجسمه دیواری لمس‌شدنی باشد.',
+        bestSpace: 'بالای کنسول ورودی، دیوار نشیمن مدرن یا فضای ناهارخوری مینیمال.',
+        sizes: [
+          { id: '60x60', label: '۶۰×۶۰ سم', wCm: 60, hCm: 60, price: 6400000 },
+          { id: '80x80', label: '۸۰×۸۰ سم', wCm: 80, hCm: 80, price: 8900000 },
+          { id: '100x100', label: '۱۰۰×۱۰۰ سم', wCm: 100, hCm: 100, price: 11800000 },
+        ],
+        palette: [
+          { name: 'سفید عاجی', hex: '#F2EFE9' },
+          { name: 'زغالی مات', hex: '#1C1C1B' },
+          { name: 'برنز کهنه', hex: '#8C7355' },
+          { name: 'چوب گردو', hex: '#4A3525' },
+        ]
+      },
+      {
+        id: 'expanse-of-calm',
+        title: 'پهنه آرامش',
+        subtitle: 'بال‌های گشوده دست‌ساز — قاب افقی',
+        defaultFeatherColor: 'bone-white',
+        roomKey: 'bedroom',
+        roomLabel: 'اتاق خواب و دیوار عریض',
+        mainImg: 'assets/web/art3_main.jpg',
+        colorImgs: { 'cream-gold': 'assets/web/art3_gold.jpg', 'bone-white': 'assets/web/art3_main.jpg' },
+        cutoutImgs: { 'cream-gold': 'assets/web/cut_art3_gold.jpg', 'bone-white': 'assets/web/cut_art3_white.jpg' },
+        isHorizontal: true,
+        macroImg: 'assets/web/art3_macro.jpg',
+        description: 'کشیدگی افقی و فرم بازِ بال‌های سفید در این تابلو، حسی از سبکی، رهایی و سکون را در سراسر دیوار پخش می‌کند. بافت ابریشمی پرهای طبیعی سفید در دل قاب عمیق مشکی، بدون آنکه فضا را شلوغ کند، دیوارهای عریض را با ظرافت پر می‌کند و جلوه‌ای آرامش‌بخش به محیط می‌دهد. انتخابی ایده‌آل برای فضاهایی که قرار است در آن‌ها نفس بکشید و از شلوغی روزمره فاصله بگیرید.',
+        bestSpace: 'بالای تاج تخت اتاق خواب مستر یا دیوار عریض پشت مبل سه‌نفره.',
+        sizes: [
+          { id: '100x50', label: '۱۰۰×۵۰ سم', wCm: 100, hCm: 50, price: 8200000 },
+          { id: '120x60', label: '۱۲۰×۶۰ سم', wCm: 120, hCm: 60, price: 10900000 },
+          { id: '150x75', label: '۱۵۰×۷۵ سم', wCm: 150, hCm: 75, price: 14500000 },
+        ],
+        palette: [
+          { name: 'سفید ابریشمی', hex: '#F5F3EF' },
+          { name: 'طوسی گرم', hex: '#7D7770' },
+          { name: 'زغالی عمیق', hex: '#141413' },
+          { name: 'کتان خاکی', hex: '#B8AFA4' },
+        ]
+      }
+    ];
+
+    const FRAMES = [
+      { id: 'matte-black', label: 'مشکی مات', color: '#111110' },
+      { id: 'walnut', label: 'چوب گردو', color: '#5A3E2B' },
+      { id: 'bronze', label: 'برنز مات', color: '#8C7355' },
+    ];
+
+    const FEATHER_COLORS = [
+      { id: 'cream-gold', label: 'کرم طلایی', hex: '#D8C39E', note: 'طیف گرم شامپاینی' },
+      { id: 'bone-white', label: 'سفید استخوانی', hex: '#F2EFE9', note: 'طیف عاجی روشن' },
+    ];
+
+    const VIZ_ROOMS = [
+      { id: 'r1', label: 'بوکله و قوسی برنزی', img: 'assets/web/room_1.jpg' },
+      { id: 'r2', label: 'چرم کنیاکی و تراورتن', img: 'assets/web/room_2.jpg' },
+      { id: 'r3', label: 'مخمل زیتونی و گوی', img: 'assets/web/room_3.jpg' },
+      { id: 'r4', label: 'آجری و ستون آلاباستر', img: 'assets/web/room_4.jpg' },
+      { id: 'r5', label: 'پاریسی و کریستال', img: 'assets/web/room_5.jpg' },
+      { id: 'r6', label: 'سرمه‌ای و قارچی برنجی', img: 'assets/web/room_6.jpg' },
+      { id: 'r7', label: 'زغالی و ترموود', img: 'assets/web/room_7.jpg' },
+      { id: 'r8', label: 'بوکله تیره و چوب', img: 'assets/web/room_8.jpg' },
+    ];
+
+    const WALL_COLORS = [
+      { id: 'charcoal', label: 'زغالی گالری', hex: '#141413' },
+      { id: 'plaster', label: 'گچ کرم گرم', hex: '#E5DFD5' },
+      { id: 'stone', label: 'طوسی سنگی', hex: '#5E5B56' },
+      { id: 'olive', label: 'زیتونی تیره', hex: '#2B332C' },
+      { id: 'sand', label: 'بژ شنی', hex: '#C7B9A5' },
+    ];
+
+    const FURNITURE_TYPES = {
+      sofa: { label: 'عرض مرجع مبل: ۲۰۰ سانتی‌متر', widthCm: 200 },
+      console: { label: 'عرض مرجع کنسول: ۱۶۰ سانتی‌متر', widthCm: 160 },
+      bed: { label: 'عرض مرجع تخت مستر: ۱۸۰ سانتی‌متر', widthCm: 180 },
+    };
+
+    const FAQS = [
+      {
+        q: 'آیا پرهای طبیعی تابلو به مرور زمان گردوغبار می‌گیرند یا تغییر رنگ می‌دهند؟',
+        a: 'تمام آثار داخل قاب عمیق نمایشگاهی (Shadow Box) با شیشه محافظ و درزگیری استاندارد بسته می‌شوند تا گردوغبار و رطوبت مستقیم به پرها نرسد. تنها کافی است هر چند ماه یک‌بار شیشه قاب را با دستمال میکروفایبر خشک تمیز کنید.'
+      },
+      {
+        q: 'امکان سفارش در ابعاد اختصاصی یا رنگ قاب متفاوت وجود دارد؟',
+        a: 'بله؛ علاوه بر سایزهای استاندارد صفحه محصول، می‌توانید از بخش مشاوره چیدمان ابعاد دقیق دیوار خود را ارسال کنید تا تابلو با تناسب اختصاصی و قاب مشکی مات، چوب گردو یا برنز مات ساخته شود.'
+      },
+      {
+        q: 'نحوه نصب تابلو روی دیوارهای گچی یا کناف چگونه است؟',
+        a: 'پشت هر قاب یراق‌آلات تراز مخفی و رولپلاک استاندارد همراه بسته ارسال می‌شود تا تابلو بدون فاصله اضافه و کاملاً تراز روی دیوار بنشیند.'
+      },
+      {
+        q: 'بسته‌بندی برای ارسال به شهرهای دیگر چقدر ایمن است؟',
+        a: 'هر تابلو در باکس محافظ ضدضربه با گوشه‌گیرهای فوم فشرده و لایه حباب‌دار چندلایه بسته‌بندی می‌شود و سلامت فیزیکی اثر تا لحظه تحویل به شما تضمین می‌گردد.'
+      }
+    ];
+
+    const state = {
+      activeFilter: 'all',
+      compareArtworkId: 'golden-ascent',
+      comparePct: 50,
+      currentProductId: null,
+      selectedSizeIdx: 1,
+      selectedFrameId: 'matte-black',
+      selectedFeatherColor: 'cream-gold',
+      stageMode: 'room',
+      zoomed: false,
+      wallColorHex: '#141413',
+      customWallUrl: null,
+      spotlightIntensity: 75,
+      furnitureKey: 'sofa',
+      openFaqIdx: 0,
+      vizArtId: 'golden-ascent',
+      vizColorId: 'cream-gold',
+      vizSizeIdx: 1,
+      vizRoomId: 'r1',
+      vizCustomWall: null,
+      vizHeightPct: 38,
+      vizLightPct: 45,
+      cardColors: { 'golden-ascent': 'cream-gold', 'halo-of-silence': 'bone-white', 'expanse-of-calm': 'bone-white' },
+      wishlist: [],
+      cart: []
+    };
+
+    const toFaNum = (n) => new Intl.NumberFormat('fa-IR').format(n);
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-4');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-4');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function toggleWishlist(artId) {
+      const idx = state.wishlist.indexOf(artId);
+      const art = ARTWORKS.find(a => a.id === artId);
+      if (idx === -1) {
+        state.wishlist.push(artId);
+        if (art) showToast(`«${art.title}» به علاقه‌مندی‌ها اضافه شد`);
+      } else {
+        state.wishlist.splice(idx, 1);
+        if (art) showToast(`«${art.title}» از علاقه‌مندی‌ها حذف شد`);
+      }
+      renderCatalog();
+      renderWishlist();
+      if (state.currentProductId) renderProductView();
+    }
+
+    function renderWishlist() {
+      const badge = document.getElementById('wishlistBadge');
+      const list = document.getElementById('wishlistItems');
+      badge.textContent = toFaNum(state.wishlist.length);
+
+      if (state.wishlist.length === 0) {
+        list.innerHTML = `
+          <div class="flex flex-col items-center justify-center py-16 text-center text-salon-muted">
+            <p class="text-sm font-light">هنوز اثری ذخیره نکرده‌اید.</p>
+            <p class="mt-1 text-xs opacity-75">با آیکون قلب روی هر تابلو می‌توانید آثار محبوب‌تان را کنار هم نگه دارید.</p>
+          </div>
+        `;
+        return;
+      }
+
+      list.innerHTML = state.wishlist.map(id => {
+        const art = ARTWORKS.find(a => a.id === id);
+        if (!art) return '';
+        return `
+          <div class="flex items-center gap-3.5 rounded-2xl border hairline bg-salon-bg/70 p-3">
+            <img src="${art.mainImg}" alt="${art.title}" class="h-20 w-16 shrink-0 rounded-xl object-cover" />
+            <div class="min-w-0 flex-1">
+              <h4 class="text-sm font-medium text-salon-text">${art.title}</h4>
+              <p class="mt-0.5 text-[11px] text-salon-muted">${art.roomLabel}</p>
+              <div class="mt-2 flex items-center gap-3">
+                <button type="button" data-open-product="${art.id}" class="text-xs text-salon-bronze hover:underline">مشاهده اثر ←</button>
+                <button type="button" data-toggle-wish="${art.id}" class="text-[11px] text-salon-muted hover:text-red-400">حذف</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalogGrid');
+      const items = state.activeFilter === 'all'
+        ? ARTWORKS
+        : ARTWORKS.filter(a => a.roomKey === state.activeFilter);
+
+      grid.innerHTML = items.map(art => {
+        const wished = state.wishlist.includes(art.id);
+        const cardColor = state.cardColors[art.id] || art.defaultFeatherColor;
+        const activeImg = art.colorImgs[cardColor] || art.mainImg;
+        return `
+        <article data-open-product="${art.id}" class="artwork-card group cursor-pointer overflow-hidden rounded-sm border hairline bg-[#191816] transition duration-300 hover:border-salon-bronze/45">
+          <div class="relative aspect-[4/5] w-full overflow-hidden bg-salon-bg">
+            <img src="${activeImg}" alt="${art.title}" class="main-img h-full w-full object-cover" />
+            <img src="${art.macroImg}" alt="ماکرو ${art.title}" class="macro-img absolute inset-0 h-full w-full object-cover" />
+            <div class="pointer-events-none absolute top-3 right-3 rounded-full border hairline bg-salon-bg/75 px-3 py-1 text-[11px] text-salon-text backdrop-blur-md">
+              ${art.roomLabel}
+            </div>
+            <button type="button" data-toggle-wish="${art.id}" aria-label="ذخیره در علاقه‌مندی‌ها" class="absolute top-3 left-3 flex h-8 w-8 items-center justify-center rounded-full border ${wished ? 'hairline-bronze bg-salon-bronze text-salon-bg' : 'hairline bg-salon-bg/75 text-salon-text hover:border-salon-bronze'} backdrop-blur-md transition">
+              <span class="text-xs leading-none">${wished ? '♥' : '♡'}</span>
+            </button>
+            <div class="pointer-events-none absolute bottom-3 left-3 rounded-full border hairline-bronze bg-salon-bg/80 px-3 py-1 text-[11px] text-salon-bronze opacity-0 backdrop-blur-md transition group-hover:opacity-100">
+              نمای ماکرو بافت
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-art text-2xl text-salon-text transition group-hover:text-salon-bronze">${art.title}</h3>
+                <p class="mt-1 text-xs font-light text-salon-muted">${art.subtitle}</p>
+              </div>
+              <span class="pt-3 text-xs font-light text-salon-bronze whitespace-nowrap">از ${toFaNum(art.sizes[0].price)} ت</span>
+            </div>
+            <div class="mt-3 flex items-center gap-2 text-[11px]">
+              <button type="button" data-card-color="${art.id}:cream-gold" class="inline-flex items-center gap-1 rounded-full border px-2 py-0.5 transition ${cardColor === 'cream-gold' ? 'hairline-bronze bg-salon-bronze/15 text-salon-bronze' : 'hairline bg-salon-bg/50 text-salon-muted hover:text-salon-text'}">
+                <span class="h-2.5 w-2.5 rounded-full border border-white/25" style="background:#D8C39E"></span>کرم طلایی
+              </button>
+              <button type="button" data-card-color="${art.id}:bone-white" class="inline-flex items-center gap-1 rounded-full border px-2 py-0.5 transition ${cardColor === 'bone-white' ? 'hairline-bronze bg-salon-bronze/15 text-salon-bronze' : 'hairline bg-salon-bg/50 text-salon-muted hover:text-salon-text'}">
+                <span class="h-2.5 w-2.5 rounded-full border border-white/25" style="background:#F2EFE9"></span>سفید استخوانی
+              </button>
+            </div>
+            <div class="mt-3.5 flex items-center justify-between border-t hairline pt-3">
+              <div class="flex items-center gap-1.5" title="پالت دکور هماهنگ">
+                ${art.palette.map(p => `<span class="h-3.5 w-3.5 rounded-full border border-white/15" style="background:${p.hex}"></span>`).join('')}
+              </div>
+              <button type="button" data-visualize-art="${art.id}" class="rounded-full border hairline-bronze bg-salon-bronze/10 px-3 py-1 text-[11px] text-salon-bronze transition hover:bg-salon-bronze hover:text-salon-bg">
+                تجسم روی دیوار و مبل
+              </button>
+            </div>
+          </div>
+        </article>
+      `;}).join('');
+    }
+
+    function jumpToVisualizer(artId, colorId, sizeIdx) {
+      const art = ARTWORKS.find(a => a.id === artId) || ARTWORKS[0];
+      state.vizArtId = art.id;
+      state.vizColorId = colorId || state.cardColors[art.id] || art.defaultFeatherColor;
+      state.vizSizeIdx = typeof sizeIdx === 'number' ? sizeIdx : 1;
+      showHome('visualizerStudio');
+      renderVisualizerStudio();
+      showToast(`«${art.title}» آماده تجسم روی ۸ دکور مبل و آباژور است`);
+    }
+
+    function renderVisualizerStudio() {
+      const art = ARTWORKS.find(a => a.id === state.vizArtId) || ARTWORKS[0];
+      const size = art.sizes[state.vizSizeIdx] || art.sizes[1];
+      const fc = FEATHER_COLORS.find(c => c.id === state.vizColorId) || FEATHER_COLORS[0];
+      const room = VIZ_ROOMS.find(r => r.id === state.vizRoomId) || VIZ_ROOMS[0];
+
+      const roomImg = document.getElementById('vizRoomImg');
+      roomImg.src = state.vizCustomWall || room.img;
+      document.getElementById('vizResetWallBtn').classList.toggle('hidden', !state.vizCustomWall);
+      document.getElementById('vizRoomNameLabel').textContent = state.vizCustomWall ? 'دیوار خانه شما' : room.label;
+
+      document.getElementById('vizArtImg').src = art.cutoutImgs[state.vizColorId] || art.cutoutImgs[art.defaultFeatherColor];
+
+      const widths = art.isHorizontal ? [52, 63, 74] : [35, 44, 53];
+      const wPct = widths[state.vizSizeIdx] || widths[1];
+      const wrapper = document.getElementById('vizArtWrapper');
+      wrapper.style.width = `${wPct}%`;
+      wrapper.style.top = `${state.vizHeightPct}%`;
+
+      document.getElementById('vizSpotlight').style.opacity = String((state.vizLightPct / 100) * 0.9);
+      document.getElementById('vizStatusPill').textContent = `${art.title} (${fc.label}) · ${size.label}`;
+
+      document.getElementById('vizArtButtons').innerHTML = ARTWORKS.map(a => `
+        <button type="button" data-viz-art="${a.id}" class="rounded-xl border px-2.5 py-2 text-xs transition ${a.id === art.id ? 'hairline-bronze bg-salon-bronze/15 text-salon-bronze font-medium' : 'hairline bg-salon-surface text-salon-muted hover:text-salon-text'}">
+          ${a.title}
+        </button>
+      `).join('');
+
+      document.getElementById('vizColorButtons').innerHTML = FEATHER_COLORS.map(c => `
+        <button type="button" data-viz-color="${c.id}" class="flex items-center justify-center gap-1.5 rounded-xl border px-2.5 py-2 text-[11px] transition ${c.id === state.vizColorId ? 'hairline-bronze bg-salon-bronze/15 text-salon-bronze' : 'hairline bg-salon-surface text-salon-muted hover:text-salon-text'}">
+          <span class="h-3 w-3 rounded-full border border-white/25" style="background:${c.hex}"></span>
+          <span>${c.label}</span>
+        </button>
+      `).join('');
+
+      document.getElementById('vizSizeButtons').innerHTML = art.sizes.map((sz, i) => `
+        <button type="button" data-viz-size="${i}" class="rounded-xl border px-1.5 py-2 text-[10px] transition ${i === state.vizSizeIdx ? 'hairline-bronze bg-salon-bronze/15 text-salon-bronze font-medium' : 'hairline bg-salon-surface text-salon-muted hover:text-salon-text'}">
+          ${sz.label.replace(' سم', '')}
+        </button>
+      `).join('');
+
+      document.getElementById('vizRoomGrid').innerHTML = VIZ_ROOMS.map(r => {
+        const active = !state.vizCustomWall && r.id === state.vizRoomId;
+        return `
+          <button type="button" data-viz-room="${r.id}" title="${r.label}" class="group overflow-hidden rounded-xl border text-center transition ${active ? 'hairline-bronze ring-1 ring-salon-bronze' : 'hairline hover:border-salon-bronze/50'}">
+            <img src="${r.img}" alt="${r.label}" class="aspect-[4/5] w-full object-cover transition group-hover:scale-105" />
+            <span class="block truncate bg-salon-surface px-1 py-1 text-[9px] ${active ? 'text-salon-bronze' : 'text-salon-muted'}">${r.label}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderCompareSection() {
+      const art = ARTWORKS.find(a => a.id === state.compareArtworkId) || ARTWORKS[0];
+      document.getElementById('compareBaseImg').src = art.mainImg;
+      document.getElementById('compareOverlayImg').src = art.macroImg;
+
+      document.getElementById('compareTabs').innerHTML = ARTWORKS.map(item => {
+        const active = item.id === art.id;
+        return `
+          <button type="button" data-compare-id="${item.id}" class="flex items-center justify-between rounded-xl border px-4 py-3 text-right transition ${active ? 'hairline-bronze bg-salon-surface text-salon-text' : 'hairline bg-salon-bg/40 text-salon-muted hover:text-salon-text'}">
+            <div>
+              <span class="block text-sm font-medium ${active ? 'text-salon-bronze' : ''}">${item.title}</span>
+              <span class="block text-[11px] opacity-80">${item.subtitle}</span>
+            </div>
+            <span class="text-xs ${active ? 'text-salon-bronze' : 'opacity-40'}">●</span>
+          </button>
+        `;
+      }).join('');
+
+      updateCompareSplit(state.comparePct);
+    }
+
+    function updateCompareSplit(pct) {
+      state.comparePct = pct;
+      const rightInset = 100 - pct;
+      document.getElementById('compareClipWrap').style.clipPath = `inset(0 ${rightInset}% 0 0)`;
+      document.getElementById('compareDivider').style.left = `${pct}%`;
+    }
+
+    function renderFaqs() {
+      document.getElementById('faqList').innerHTML = FAQS.map((item, idx) => {
+        const open = state.openFaqIdx === idx;
+        return `
+          <div class="overflow-hidden rounded-2xl border ${open ? 'hairline-bronze bg-salon-surface' : 'hairline bg-salon-bg/60'} transition">
+            <button type="button" data-faq-idx="${idx}" class="flex w-full items-center justify-between gap-4 px-5 py-4 text-right text-sm font-normal text-salon-text">
+              <span>${item.q}</span>
+              <span class="text-salon-bronze text-lg leading-none transition-transform ${open ? 'rotate-45' : ''}">+</span>
+            </button>
+            <div class="${open ? 'block' : 'hidden'} border-t hairline px-5 py-4 text-xs font-light leading-7 text-salon-muted">
+              ${item.a}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openProduct(id, initialStage) {
+      const art = ARTWORKS.find(a => a.id === id);
+      if (!art) return;
+      state.currentProductId = id;
+      state.selectedSizeIdx = 1;
+      state.selectedFrameId = 'matte-black';
+      state.selectedFeatherColor = state.cardColors[art.id] || art.defaultFeatherColor;
+      state.stageMode = initialStage || 'room';
+      state.zoomed = false;
+      state.furnitureKey = art.roomKey === 'bedroom' ? 'bed' : (art.roomKey === 'console' ? 'console' : 'sofa');
+
+      document.getElementById('wishlistOverlay').classList.add('hidden');
+      document.getElementById('mobileMenuDrawer').classList.add('hidden');
+      document.getElementById('homeView').classList.add('hidden');
+      document.getElementById('productView').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      renderProductView();
+    }
+
+    function showHome(scrollTargetId) {
+      document.getElementById('mobileMenuDrawer').classList.add('hidden');
+      document.getElementById('productView').classList.add('hidden');
+      document.getElementById('homeView').classList.remove('hidden');
+      state.currentProductId = null;
+      if (scrollTargetId) {
+        const target = document.getElementById(scrollTargetId);
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function renderWallStudio(art, size, frame) {
+      const wallCanvas = document.getElementById('wallCanvas');
+      const spotlightLayer = document.getElementById('wallSpotlightLayer');
+      const furn = FURNITURE_TYPES[state.furnitureKey];
+      const resetBtn = document.getElementById('resetWallPhotoBtn');
+
+      if (state.customWallUrl) {
+        wallCanvas.style.backgroundImage = `url("${state.customWallUrl}")`;
+        resetBtn.classList.remove('hidden');
+      } else {
+        wallCanvas.style.backgroundImage = 'none';
+        wallCanvas.style.backgroundColor = state.wallColorHex;
+        resetBtn.classList.add('hidden');
+      }
+
+      const opacity = (state.spotlightIntensity / 100) * 0.95;
+      spotlightLayer.style.opacity = String(opacity);
+      document.getElementById('spotlightVal').textContent = `${toFaNum(state.spotlightIntensity)}٪`;
+      document.getElementById('spotlightRange').value = state.spotlightIntensity;
+
+      const widthPct = Math.min(82, Math.max(26, Math.round((size.wCm / furn.widthCm) * 82)));
+      const box = document.getElementById('scaleArtworkBox');
+      box.style.width = `${widthPct}%`;
+      box.style.aspectRatio = `${size.wCm} / ${size.hCm}`;
+      box.style.borderColor = frame.color;
+
+      document.getElementById('dimWidthLabel').textContent = `${toFaNum(size.wCm)} سانتی‌متر`;
+      const fcStudio = FEATHER_COLORS.find(c => c.id === state.selectedFeatherColor);
+      document.getElementById('scaleThumbImg').style.filter = 'none';
+      document.getElementById('scaleReadout').textContent = `${art.title} (${fcStudio.label}) — ابعاد ${size.label}`;
+      document.getElementById('furnitureRefLabel').textContent = furn.label;
+      document.getElementById('scaleFrameLabel').textContent = `قاب: ${frame.label}`;
+
+      document.getElementById('wallColorSwatches').innerHTML = WALL_COLORS.map(c => {
+        const active = !state.customWallUrl && state.wallColorHex === c.hex;
+        return `
+          <button type="button" data-wall-hex="${c.hex}" title="${c.label}" class="flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] transition ${active ? 'hairline-bronze bg-salon-bg text-salon-bronze' : 'hairline bg-salon-bg/50 text-salon-muted hover:text-salon-text'}">
+            <span class="h-3.5 w-3.5 rounded-full border border-white/25" style="background:${c.hex}"></span>
+            <span class="hidden sm:inline">${c.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.furn-btn').forEach(btn => {
+        const active = btn.dataset.furniture === state.furnitureKey;
+        btn.className = active
+          ? 'furn-btn rounded-full border hairline-bronze bg-salon-bronze/15 px-3 py-1 text-[11px] text-salon-bronze'
+          : 'furn-btn rounded-full border hairline bg-salon-bg px-3 py-1 text-[11px] text-salon-muted hover:text-salon-text';
+      });
+    }
+
+    function renderProductView() {
+      const art = ARTWORKS.find(a => a.id === state.currentProductId);
+      if (!art) return;
+      const size = art.sizes[state.selectedSizeIdx];
+      const frame = FRAMES.find(f => f.id === state.selectedFrameId);
+      const wished = state.wishlist.includes(art.id);
+
+      document.getElementById('productBreadcrumb').textContent = `کلکسیون آرتزون / ${art.roomLabel} / ${art.title}`;
+      document.getElementById('pRoomTag').textContent = art.roomLabel;
+      document.getElementById('pTitle').textContent = art.title;
+      document.getElementById('pSubtitle').textContent = art.subtitle;
+      document.getElementById('pPrice').textContent = toFaNum(size.price);
+      document.getElementById('pDescription').textContent = art.description;
+      document.getElementById('pBestSpace').textContent = ' ' + art.bestSpace;
+
+      document.getElementById('pWishlistIcon').textContent = wished ? '♥' : '♡';
+      document.getElementById('pWishlistText').textContent = wished ? 'ذخیره شده' : 'ذخیره اثر';
+      const pWishBtn = document.getElementById('pWishlistBtn');
+      pWishBtn.classList.toggle('hairline-bronze', wished);
+      pWishBtn.classList.toggle('text-salon-bronze', wished);
+
+      const realColorImg = art.colorImgs[state.selectedFeatherColor] || art.mainImg;
+      document.getElementById('thumbRoom').src = realColorImg;
+      document.getElementById('thumbMacro').src = art.macroImg;
+      document.getElementById('scaleThumbImg').src = realColorImg;
+
+      const imageStage = document.getElementById('imageStage');
+      const scaleStage = document.getElementById('scaleStage');
+      const toggleZoomBtn = document.getElementById('toggleZoomBtn');
+      const stageImg = document.getElementById('stageImg');
+      const stageBadge = document.getElementById('stageBadge');
+
+      if (state.stageMode === 'scale') {
+        imageStage.classList.add('hidden');
+        scaleStage.classList.remove('hidden');
+        toggleZoomBtn.classList.add('invisible');
+        renderWallStudio(art, size, frame);
+      } else {
+        scaleStage.classList.add('hidden');
+        imageStage.classList.remove('hidden');
+        toggleZoomBtn.classList.remove('invisible');
+        stageImg.src = state.stageMode === 'macro' ? art.macroImg : realColorImg;
+        stageImg.alt = art.title;
+        const fcObj = FEATHER_COLORS.find(c => c.id === state.selectedFeatherColor);
+        const isAltMacro = state.stageMode === 'macro' && state.selectedFeatherColor !== art.defaultFeatherColor;
+        if (isAltMacro && state.selectedFeatherColor === 'cream-gold') {
+          stageImg.style.filter = 'sepia(0.26) saturate(1.2) brightness(0.98)';
+        } else if (isAltMacro && state.selectedFeatherColor === 'bone-white') {
+          stageImg.style.filter = 'saturate(0.18) brightness(1.06) contrast(1.02)';
+        } else {
+          stageImg.style.filter = 'none';
+        }
+        stageBadge.textContent = (state.stageMode === 'macro'
+          ? 'نمای ماکرو بافت'
+          : `نمای فضا — ${art.roomLabel}`) + ` · رنگ پر: ${fcObj.label}`;
+        applyZoomVisual();
+      }
+
+      document.querySelectorAll('.stage-tab').forEach(btn => {
+        const active = btn.dataset.stage === state.stageMode;
+        btn.className = active
+          ? 'stage-tab rounded-full border hairline-bronze bg-salon-bronze/15 px-4 py-1.5 text-xs text-salon-bronze transition'
+          : 'stage-tab rounded-full border hairline bg-salon-surface px-4 py-1.5 text-xs text-salon-muted transition hover:text-salon-text';
+      });
+      document.querySelectorAll('.thumb-btn').forEach(btn => {
+        const active = btn.dataset.stage === state.stageMode;
+        btn.classList.toggle('hairline-bronze', active);
+        btn.classList.toggle('hairline', !active);
+      });
+
+      document.getElementById('featherColorOptions').innerHTML = FEATHER_COLORS.map(fc => `
+        <button type="button" data-feather-color="${fc.id}" class="flex items-center gap-2.5 rounded-xl border px-3.5 py-2.5 text-right transition ${fc.id === state.selectedFeatherColor ? 'hairline-bronze bg-salon-bronze/15 text-salon-bronze' : 'hairline bg-salon-surface text-salon-muted hover:text-salon-text'}">
+          <span class="h-5 w-5 shrink-0 rounded-full border border-white/25 shadow-inner" style="background:${fc.hex}"></span>
+          <span class="min-w-0">
+            <span class="block text-xs font-medium">${fc.label}</span>
+            <span class="block text-[10px] opacity-75">${fc.note}</span>
+          </span>
+        </button>
+      `).join('');
+
+      document.getElementById('sizeOptions').innerHTML = art.sizes.map((s, idx) => `
+        <button type="button" data-size-idx="${idx}" class="rounded-xl border px-3 py-2.5 text-center transition ${idx === state.selectedSizeIdx ? 'hairline-bronze bg-salon-bronze/15 text-salon-bronze' : 'hairline bg-salon-surface text-salon-muted hover:text-salon-text'}">
+          <span class="block text-xs font-medium">${s.label}</span>
+          <span class="mt-0.5 block text-[11px] opacity-80">${toFaNum(s.price)} ت</span>
+        </button>
+      `).join('');
+
+      document.getElementById('frameOptions').innerHTML = FRAMES.map(f => `
+        <button type="button" data-frame-id="${f.id}" class="flex items-center justify-center gap-2 rounded-xl border px-3 py-2.5 text-xs transition ${f.id === state.selectedFrameId ? 'hairline-bronze bg-salon-bronze/15 text-salon-bronze' : 'hairline bg-salon-surface text-salon-muted hover:text-salon-text'}">
+          <span class="h-3.5 w-3.5 rounded-full border border-white/25" style="background:${f.color}"></span>
+          <span>${f.label}</span>
+        </button>
+      `).join('');
+
+      document.getElementById('paletteSwatches').innerHTML = art.palette.map(p => `
+        <button type="button" data-copy-hex="${p.hex}" data-copy-name="${p.name}" class="group flex flex-col items-center rounded-xl border hairline bg-salon-bg/60 p-2 transition hover:border-salon-bronze/50">
+          <span class="h-7 w-7 rounded-full border border-white/15 shadow-inner transition group-hover:scale-110" style="background:${p.hex}"></span>
+          <span class="mt-1.5 text-[10px] text-salon-text">${p.name}</span>
+          <span class="text-[9px] font-mono text-salon-muted" dir="ltr">${p.hex}</span>
+        </button>
+      `).join('');
+
+      const related = ARTWORKS.filter(a => a.id !== art.id);
+      document.getElementById('relatedGrid').innerHTML = related.map(r => `
+        <div data-open-product="${r.id}" class="flex cursor-pointer items-center gap-4 rounded-2xl border hairline bg-salon-surface p-3.5 transition hover:border-salon-bronze/50">
+          <img src="${r.mainImg}" alt="${r.title}" class="h-24 w-20 shrink-0 rounded-xl object-cover" />
+          <div class="min-w-0 flex-1">
+            <span class="text-[11px] text-salon-bronze">${r.roomLabel}</span>
+            <h4 class="mt-0.5 text-base font-medium text-salon-text">${r.title}</h4>
+            <p class="text-xs font-light text-salon-muted">${r.subtitle}</p>
+          </div>
+          <span class="text-xs text-salon-bronze">مشاهده ←</span>
+        </div>
+      `).join('');
+    }
+
+    function applyZoomVisual() {
+      const stage = document.getElementById('imageStage');
+      const img = document.getElementById('stageImg');
+      const txt = document.getElementById('zoomBtnText');
+      if (state.zoomed) {
+        stage.classList.add('zoomed');
+        img.style.transform = 'scale(2)';
+        txt.textContent = 'خروج از بزرگ‌نمایی';
+      } else {
+        stage.classList.remove('zoomed');
+        img.style.transform = 'scale(1)';
+        img.style.transformOrigin = 'center center';
+        txt.textContent = 'بزرگ‌نمایی بافت';
+      }
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cartItems');
+      const badge = document.getElementById('cartBadge');
+      const totalEl = document.getElementById('cartTotal');
+      const checkoutBtn = document.getElementById('checkoutBtn');
+
+      const totalCount = state.cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalPrice = state.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      badge.textContent = toFaNum(totalCount);
+      totalEl.textContent = `${toFaNum(totalPrice)} تومان`;
+      checkoutBtn.disabled = state.cart.length === 0;
+
+      if (state.cart.length === 0) {
+        container.innerHTML = `
+          <div class="flex flex-col items-center justify-center py-16 text-center text-salon-muted">
+            <p class="text-sm font-light">سبد خرید شما هنوز خالی است.</p>
+            <p class="mt-1 text-xs opacity-75">یکی از آثار کلکسیون را انتخاب کنید.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = state.cart.map((item, idx) => `
+        <div class="flex gap-3.5 rounded-2xl border hairline bg-salon-bg/70 p-3">
+          <img src="${item.img}" alt="${item.title}" class="h-20 w-16 shrink-0 rounded-xl object-cover" />
+          <div class="min-w-0 flex-1">
+            <div class="flex items-start justify-between gap-2">
+              <h4 class="text-sm font-medium text-salon-text">${item.title}</h4>
+              <button type="button" data-cart-remove="${idx}" class="text-xs text-salon-muted hover:text-red-400">حذف</button>
+            </div>
+            <p class="mt-0.5 text-[11px] text-salon-muted">پر ${item.featherColorLabel} · ${item.sizeLabel} · قاب ${item.frameLabel}</p>
+            <div class="mt-2.5 flex items-center justify-between">
+              <div class="flex items-center gap-2 rounded-full border hairline bg-salon-surface px-2 py-0.5">
+                <button type="button" data-cart-delta="${idx}:1" class="px-1 text-xs text-salon-bronze">+</button>
+                <span class="text-xs text-salon-text">${toFaNum(item.qty)}</span>
+                <button type="button" data-cart-delta="${idx}:-1" class="px-1 text-xs text-salon-muted">−</button>
+              </div>
+              <span class="text-xs font-medium text-salon-text">${toFaNum(item.price * item.qty)} ت</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    // Scroll Progress Bar
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = h > 0 ? Math.min(100, (window.scrollY / h) * 100) : 0;
+      document.getElementById('scrollProgress').style.width = `${pct}%`;
+    });
+
+    // Header & Mobile Menu
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenuDrawer').classList.toggle('hidden');
+    });
+    document.getElementById('brandHomeBtn').addEventListener('click', () => showHome());
+    document.getElementById('backToHomeBtn').addEventListener('click', () => showHome('collection'));
+    document.getElementById('heroExploreBtn').addEventListener('click', () => {
+      document.getElementById('collection').scrollIntoView({ behavior: 'smooth' });
+    });
+    document.getElementById('heroFeaturedBtn').addEventListener('click', () => openProduct('golden-ascent'));
+    document.getElementById('compareOpenProductBtn').addEventListener('click', () => openProduct(state.compareArtworkId, 'scale'));
+
+    document.querySelectorAll('.nav-link').forEach(btn => {
+      btn.addEventListener('click', () => showHome(btn.dataset.nav));
+    });
+
+    // Compare Range Slider
+    document.getElementById('compareRange').addEventListener('input', (e) => {
+      updateCompareSplit(Number(e.target.value));
+    });
+
+    // Visualizer Studio Listeners
+    document.getElementById('vizHeightRange').addEventListener('input', (e) => {
+      state.vizHeightPct = Number(e.target.value);
+      renderVisualizerStudio();
+    });
+    document.getElementById('vizLightRange').addEventListener('input', (e) => {
+      state.vizLightPct = Number(e.target.value);
+      renderVisualizerStudio();
+    });
+    document.getElementById('vizCustomWallInput').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.vizCustomWall = reader.result;
+        renderVisualizerStudio();
+        showToast('دیوار خانه شما بارگذاری شد — سایز و ارتفاع را تنظیم کنید');
+      };
+      reader.readAsDataURL(file);
+    });
+    document.getElementById('vizResetWallBtn').addEventListener('click', () => {
+      state.vizCustomWall = null;
+      document.getElementById('vizCustomWallInput').value = '';
+      renderVisualizerStudio();
+    });
+    document.getElementById('vizGoProductBtn').addEventListener('click', () => {
+      state.cardColors[state.vizArtId] = state.vizColorId;
+      openProduct(state.vizArtId);
+      state.selectedSizeIdx = state.vizSizeIdx;
+      renderProductView();
+    });
+    document.getElementById('vizAddCartBtn').addEventListener('click', () => {
+      const art = ARTWORKS.find(a => a.id === state.vizArtId) || ARTWORKS[0];
+      const size = art.sizes[state.vizSizeIdx] || art.sizes[1];
+      const fc = FEATHER_COLORS.find(c => c.id === state.vizColorId) || FEATHER_COLORS[0];
+      const frame = FRAMES[0];
+      const existing = state.cart.find(
+        i => i.id === art.id && i.sizeId === size.id && i.frameId === frame.id && i.featherColorId === fc.id
+      );
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({
+          id: art.id,
+          title: art.title,
+          img: art.colorImgs[fc.id] || art.mainImg,
+          sizeId: size.id,
+          sizeLabel: size.label,
+          frameId: frame.id,
+          frameLabel: frame.label,
+          featherColorId: fc.id,
+          featherColorLabel: fc.label,
+          price: size.price,
+          qty: 1
+        });
+      }
+      renderCart();
+      showToast(`«${art.title}» (${fc.label} · ${size.label}) به سبد خرید اضافه شد`);
+    });
+    document.getElementById('productVisualizeBtn').addEventListener('click', () => {
+      if (state.currentProductId) {
+        jumpToVisualizer(state.currentProductId, state.selectedFeatherColor, state.selectedSizeIdx);
+      }
+    });
+
+    // Room Filters
+    document.getElementById('roomFilters').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-room]');
+      if (!btn) return;
+      state.activeFilter = btn.dataset.room;
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        const active = b.dataset.room === state.activeFilter;
+        b.className = active
+          ? 'filter-btn rounded-full border hairline-bronze bg-salon-bronze/15 px-4 py-1.5 text-xs text-salon-bronze transition'
+          : 'filter-btn rounded-full border hairline bg-salon-surface px-4 py-1.5 text-xs text-salon-muted transition hover:text-salon-text';
+      });
+      renderCatalog();
+    });
+
+    // Product Page Wishlist
+    document.getElementById('pWishlistBtn').addEventListener('click', () => {
+      if (state.currentProductId) toggleWishlist(state.currentProductId);
+    });
+
+    // Wall Studio: Spotlight slider & Custom Wall Upload
+    document.getElementById('spotlightRange').addEventListener('input', (e) => {
+      state.spotlightIntensity = Number(e.target.value);
+      const art = ARTWORKS.find(a => a.id === state.currentProductId);
+      if (art) renderWallStudio(art, art.sizes[state.selectedSizeIdx], FRAMES.find(f => f.id === state.selectedFrameId));
+    });
+
+    document.getElementById('wallPhotoInput').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.customWallUrl = reader.result;
+        const art = ARTWORKS.find(a => a.id === state.currentProductId);
+        if (art) renderWallStudio(art, art.sizes[state.selectedSizeIdx], FRAMES.find(f => f.id === state.selectedFrameId));
+        showToast('عکس دیوار شما بارگذاری شد — سایز و قاب را تست کنید');
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById('resetWallPhotoBtn').addEventListener('click', () => {
+      state.customWallUrl = null;
+      document.getElementById('wallPhotoInput').value = '';
+      const art = ARTWORKS.find(a => a.id === state.currentProductId);
+      if (art) renderWallStudio(art, art.sizes[state.selectedSizeIdx], FRAMES.find(f => f.id === state.selectedFrameId));
+    });
+
+    // Global Delegated Clicks
+    document.addEventListener('click', (e) => {
+      const wishBtn = e.target.closest('[data-toggle-wish]');
+      if (wishBtn) {
+        e.stopPropagation();
+        toggleWishlist(wishBtn.dataset.toggleWish);
+        return;
+      }
+
+      const cardColorBtn = e.target.closest('[data-card-color]');
+      if (cardColorBtn) {
+        e.stopPropagation();
+        const [artId, colId] = cardColorBtn.dataset.cardColor.split(':');
+        state.cardColors[artId] = colId;
+        renderCatalog();
+        return;
+      }
+
+      const vizCardBtn = e.target.closest('[data-visualize-art]');
+      if (vizCardBtn) {
+        e.stopPropagation();
+        const aId = vizCardBtn.dataset.visualizeArt;
+        jumpToVisualizer(aId, state.cardColors[aId]);
+        return;
+      }
+
+      const vArtBtn = e.target.closest('[data-viz-art]');
+      if (vArtBtn) {
+        state.vizArtId = vArtBtn.dataset.vizArt;
+        renderVisualizerStudio();
+        return;
+      }
+      const vColBtn = e.target.closest('[data-viz-color]');
+      if (vColBtn) {
+        state.vizColorId = vColBtn.dataset.vizColor;
+        renderVisualizerStudio();
+        return;
+      }
+      const vSizeBtn = e.target.closest('[data-viz-size]');
+      if (vSizeBtn) {
+        state.vizSizeIdx = Number(vSizeBtn.dataset.vizSize);
+        renderVisualizerStudio();
+        return;
+      }
+      const vRoomBtn = e.target.closest('[data-viz-room]');
+      if (vRoomBtn) {
+        state.vizCustomWall = null;
+        state.vizRoomId = vRoomBtn.dataset.vizRoom;
+        renderVisualizerStudio();
+        return;
+      }
+
+      const openCard = e.target.closest('[data-open-product]');
+      if (openCard) {
+        openProduct(openCard.dataset.openProduct);
+        return;
+      }
+
+      const cmpBtn = e.target.closest('[data-compare-id]');
+      if (cmpBtn) {
+        state.compareArtworkId = cmpBtn.dataset.compareId;
+        renderCompareSection();
+        return;
+      }
+
+      const faqBtn = e.target.closest('[data-faq-idx]');
+      if (faqBtn) {
+        const idx = Number(faqBtn.dataset.faqIdx);
+        state.openFaqIdx = state.openFaqIdx === idx ? -1 : idx;
+        renderFaqs();
+        return;
+      }
+
+      const stageBtn = e.target.closest('[data-stage]');
+      if (stageBtn) {
+        state.stageMode = stageBtn.dataset.stage;
+        state.zoomed = false;
+        renderProductView();
+        return;
+      }
+
+      const wallBtn = e.target.closest('[data-wall-hex]');
+      if (wallBtn) {
+        state.customWallUrl = null;
+        state.wallColorHex = wallBtn.dataset.wallHex;
+        const art = ARTWORKS.find(a => a.id === state.currentProductId);
+        if (art) renderWallStudio(art, art.sizes[state.selectedSizeIdx], FRAMES.find(f => f.id === state.selectedFrameId));
+        return;
+      }
+
+      const furnBtn = e.target.closest('[data-furniture]');
+      if (furnBtn) {
+        state.furnitureKey = furnBtn.dataset.furniture;
+        const art = ARTWORKS.find(a => a.id === state.currentProductId);
+        if (art) renderWallStudio(art, art.sizes[state.selectedSizeIdx], FRAMES.find(f => f.id === state.selectedFrameId));
+        return;
+      }
+
+      const sizeBtn = e.target.closest('[data-size-idx]');
+      if (sizeBtn) {
+        state.selectedSizeIdx = Number(sizeBtn.dataset.sizeIdx);
+        renderProductView();
+        return;
+      }
+
+      const frameBtn = e.target.closest('[data-frame-id]');
+      if (frameBtn) {
+        state.selectedFrameId = frameBtn.dataset.frameId;
+        renderProductView();
+        return;
+      }
+
+      const featherBtn = e.target.closest('[data-feather-color]');
+      if (featherBtn) {
+        state.selectedFeatherColor = featherBtn.dataset.featherColor;
+        renderProductView();
+        return;
+      }
+
+      const copyBtn = e.target.closest('[data-copy-hex]');
+      if (copyBtn) {
+        copyText(copyBtn.dataset.copyHex);
+        showToast(`کد رنگ ${copyBtn.dataset.copyName} (${copyBtn.dataset.copyHex}) کپی شد`);
+        return;
+      }
+
+      const removeBtn = e.target.closest('[data-cart-remove]');
+      if (removeBtn) {
+        state.cart.splice(Number(removeBtn.dataset.cartRemove), 1);
+        renderCart();
+        return;
+      }
+
+      const deltaBtn = e.target.closest('[data-cart-delta]');
+      if (deltaBtn) {
+        const [idxStr, dStr] = deltaBtn.dataset.cartDelta.split(':');
+        const idx = Number(idxStr);
+        const delta = Number(dStr);
+        state.cart[idx].qty += delta;
+        if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+        renderCart();
+      }
+    });
+
+    // Zoom stage interactions
+    const imageStageEl = document.getElementById('imageStage');
+    const stageImgEl = document.getElementById('stageImg');
+    document.getElementById('toggleZoomBtn').addEventListener('click', () => {
+      state.zoomed = !state.zoomed;
+      applyZoomVisual();
+    });
+    imageStageEl.addEventListener('click', () => {
+      state.zoomed = !state.zoomed;
+      applyZoomVisual();
+    });
+    imageStageEl.addEventListener('mousemove', (e) => {
+      if (!state.zoomed) return;
+      const rect = imageStageEl.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      stageImgEl.style.transformOrigin = `${x}% ${y}%`;
+    });
+
+    // Add to cart
+    document.getElementById('addToCartBtn').addEventListener('click', () => {
+      const art = ARTWORKS.find(a => a.id === state.currentProductId);
+      if (!art) return;
+      const size = art.sizes[state.selectedSizeIdx];
+      const frame = FRAMES.find(f => f.id === state.selectedFrameId);
+      const fc = FEATHER_COLORS.find(c => c.id === state.selectedFeatherColor);
+      const existing = state.cart.find(
+        i => i.id === art.id && i.sizeId === size.id && i.frameId === frame.id && i.featherColorId === fc.id
+      );
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({
+          id: art.id,
+          title: art.title,
+          img: art.colorImgs[fc.id] || art.mainImg,
+          sizeId: size.id,
+          sizeLabel: size.label,
+          frameId: frame.id,
+          frameLabel: frame.label,
+          featherColorId: fc.id,
+          featherColorLabel: fc.label,
+          price: size.price,
+          qty: 1
+        });
+      }
+      renderCart();
+      showToast(`«${art.title}» (${fc.label} · ${size.label}) به سبد خرید اضافه شد`);
+    });
+
+    // Wishlist & Cart Drawers
+    const wishlistOverlay = document.getElementById('wishlistOverlay');
+    document.getElementById('openWishlistBtn').addEventListener('click', () => {
+      wishlistOverlay.classList.remove('hidden');
+    });
+    document.getElementById('closeWishlistBtn').addEventListener('click', () => {
+      wishlistOverlay.classList.add('hidden');
+    });
+    wishlistOverlay.addEventListener('click', (e) => {
+      if (e.target === wishlistOverlay) wishlistOverlay.classList.add('hidden');
+    });
+
+    const cartOverlay = document.getElementById('cartOverlay');
+    document.getElementById('openCartBtn').addEventListener('click', () => {
+      document.getElementById('checkoutMsg').textContent = '';
+      cartOverlay.classList.remove('hidden');
+    });
+    document.getElementById('closeCartBtn').addEventListener('click', () => {
+      cartOverlay.classList.add('hidden');
+    });
+    cartOverlay.addEventListener('click', (e) => {
+      if (e.target === cartOverlay) cartOverlay.classList.add('hidden');
+    });
+    document.getElementById('checkoutBtn').addEventListener('click', () => {
+      if (state.cart.length === 0) return;
+      document.getElementById('checkoutMsg').textContent = 'سفارش نمایشی شما با موفقیت ثبت شد — در نسخه نهایی به درگاه پرداخت متصل می‌شود.';
+      state.cart = [];
+      renderCart();
+    });
+
+    // Consultation Form
+    document.getElementById('consultForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const room = document.getElementById('consultRoom').value;
+      const widthVal = Number(document.getElementById('consultWidth').value);
+      const resEl = document.getElementById('consultResult');
+      if (!widthVal || widthVal < 60) {
+        resEl.textContent = 'لطفاً عرض تقریبی دیوار یا مبل را (حداقل ۶۰ سانتی‌متر) وارد کنید.';
+        return;
+      }
+      const idealMin = Math.round(widthVal * 0.55);
+      const idealMax = Math.round(widthVal * 0.7);
+      resEl.textContent = `پیشنهاد برای ${room}: عرض ایده‌آل تابلو بین ${toFaNum(idealMin)} تا ${toFaNum(idealMax)} سانتی‌متر است.`;
+      showToast('پیشنهاد سایز اختصاصی شما محاسبه شد');
+    });
+
+    // Initial render
+    renderCatalog();
+    renderVisualizerStudio();
+    renderCompareSection();
+    renderFaqs();
+    renderWishlist();
+    renderCart();
+  </script>
+</body>
+</html>

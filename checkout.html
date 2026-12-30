@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آرتزون | سبد خرید و تسویه‌حساب لوکس</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gulzar&family=Noto+Nastaliq+Urdu:wght@500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            salon: {
+              bg: '#141413',
+              surface: '#191816',
+              elevated: '#1E1D1B',
+              plaster: '#E8E2D9',
+              muted: '#9A948C',
+              bronze: '#C5A47E',
+              bronzeDark: '#8C7355',
+              walnut: '#4A3525',
+            }
+          },
+          fontFamily: {
+            sans: ['Vazirmatn', 'system-ui', 'sans-serif'],
+            nastaliq: ['Gulzar', 'Noto Nastaliq Urdu', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root { color-scheme: dark; }
+    html, body {
+      background-color: #141413;
+      color: #E8E2D9;
+      font-family: 'Vazirmatn', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Nastaliq v2 with protected vertical padding */
+    .font-nastaliq-v2 {
+      font-family: 'Gulzar', 'Noto Nastaliq Urdu', serif;
+      line-height: 2.32;
+      padding-top: 0.24em;
+      padding-bottom: 0.42em;
+      overflow: visible;
+      letter-spacing: 0;
+    }
+
+    .hairline { border-color: rgba(232, 226, 217, 0.085); }
+    .hairline-bronze { border-color: rgba(197, 164, 126, 0.42); }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #141413; }
+    ::-webkit-scrollbar-thumb { background: rgba(197, 164, 126, 0.25); border-radius: 2px; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-salon-bg text-salon-plaster antialiased selection:bg-salon-bronze/30 selection:text-salon-plaster">
+
+  <!-- Top Nu-Minimal Header -->
+  <header class="sticky top-0 z-40 bg-salon-bg/92 backdrop-blur-md border-b hairline">
+    <div class="max-w-[1520px] mx-auto px-5 lg:px-10 h-16 flex items-center justify-between gap-6">
+      <div class="flex items-center gap-3.5 shrink-0">
+        <img src="assets/web/logo_dark_icon.png" alt="آرتزون" class="h-8 w-8 object-contain opacity-95" />
+        <div class="flex flex-col leading-none">
+          <span class="text-sm font-medium tracking-[0.22em] text-salon-plaster">ARTEZONE</span>
+          <span class="text-[11px] text-salon-muted mt-1">ثبت سفارش و تسویه‌حساب</span>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-8 text-[13px] text-salon-muted">
+        <button type="button" data-nav-page="صفحه اصلی" class="hover:text-salon-plaster transition-colors py-1">صفحه اصلی</button>
+        <button type="button" data-nav-page="گالری و فروشگاه" class="hover:text-salon-plaster transition-colors py-1">گالری و فروشگاه</button>
+        <button type="button" data-nav-page="استودیو تجسم روی دیوار" class="hover:text-salon-plaster transition-colors py-1">استودیو تجسم روی دیوار</button>
+        <button type="button" data-nav-page="جزئیات اثر" class="hover:text-salon-plaster transition-colors py-1">جزئیات اثر</button>
+        <button type="button" aria-current="page" class="text-salon-bronze font-medium border-b border-salon-bronze pb-1">سبد خرید و تسویه‌حساب</button>
+      </nav>
+
+      <div class="flex items-center gap-2 text-[11px] text-salon-muted">
+        <svg class="w-4 h-4 text-salon-bronze" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+        <span class="hidden sm:inline">پرداخت امن و بیمه ارسال</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-5 lg:px-10 py-8 lg:py-10 flex flex-col gap-8">
+
+    <!-- Editorial Title + 4-Step Progress Stepper -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-7 border-b hairline">
+      <div>
+        <div class="flex items-center gap-2.5 text-[11px] tracking-widest text-salon-bronze uppercase mb-1">
+          <span class="w-5 h-px bg-salon-bronze/70"></span>
+          <span>PRIVATE ACQUISITION • صفحه ۴ از نسخه وب</span>
+        </div>
+        <h1 class="font-nastaliq-v2 text-3xl sm:text-4xl text-salon-plaster font-normal">
+          سبد انتخاب و تسویه‌حساب گالری
+        </h1>
+      </div>
+
+      <!-- Interactive 4-Step Stepper -->
+      <div id="stepperBar" class="grid grid-cols-4 gap-2 sm:gap-3 w-full lg:w-auto">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <!-- Main 2-Column Checkout Architecture -->
+    <div id="checkoutWorkspace" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- RIGHT COLUMN (RTL Primary — 65%): Active Step Content -->
+      <section class="lg:col-span-8 flex flex-col gap-6">
+
+        <!-- STEP 1: CART REVIEW -->
+        <div id="stepPanel1" class="bg-salon-surface border hairline rounded-sm p-6 sm:p-8 flex flex-col gap-6">
+          <div class="flex items-center justify-between border-b hairline pb-4">
+            <div>
+              <h2 class="font-nastaliq-v2 text-2xl sm:text-3xl text-salon-plaster">۱. بازبینی آثار انتخابی</h2>
+              <p class="text-xs text-salon-muted">رنگ پر طبیعی، ابعاد و رنگ قاب جعبه‌ای هر اثر را پیش از ادامه تایید کنید.</p>
+            </div>
+            <span id="step1ItemCount" class="text-xs px-2.5 py-1 bg-salon-bg border hairline rounded-sm text-salon-bronze">۲ اثر</span>
+          </div>
+
+          <div id="cartListContainer" class="flex flex-col gap-4"></div>
+
+          <!-- Quick Add Companion Artwork Strip -->
+          <div class="pt-4 border-t hairline">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs text-salon-muted">پیشنهاد تکمیل‌کننده کلکسیون برای افزودن سریع:</span>
+            </div>
+            <div id="quickAddStrip" class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
+          </div>
+
+          <div class="flex justify-end pt-2">
+            <button type="button" id="btnStep1Next" class="px-7 py-3.5 bg-salon-bronze hover:bg-[#d3b48e] text-salon-bg text-xs font-semibold rounded-sm transition-colors">
+              ادامه به اطلاعات ارسال و نصب ←
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2: SHIPPING & WHITE-GLOVE DELIVERY -->
+        <div id="stepPanel2" class="hidden bg-salon-surface border hairline rounded-sm p-6 sm:p-8 flex flex-col gap-6">
+          <div class="border-b hairline pb-4">
+            <h2 class="font-nastaliq-v2 text-2xl sm:text-3xl text-salon-plaster">۲. نشانی تحویل و شیوه ارسال</h2>
+            <p class="text-xs text-salon-muted">تمامی آثار دست‌ساز در بسته‌بندی ضدضربه و همراه با بیمه سلامت فیزیکی ارسال می‌شوند.</p>
+          </div>
+
+          <!-- Recipient Form -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="inpFullName" class="block text-[11px] text-salon-muted mb-1.5">نام و نام خانوادگی تحویل‌گیرنده *</label>
+              <input type="text" id="inpFullName" value="سارا رادمنش" class="w-full bg-salon-bg border hairline focus:border-salon-bronze rounded-sm px-3.5 py-2.5 text-xs text-salon-plaster outline-none" />
+            </div>
+            <div>
+              <label for="inpPhone" class="block text-[11px] text-salon-muted mb-1.5">شماره همراه (جهت هماهنگی ارسال) *</label>
+              <input type="tel" id="inpPhone" dir="ltr" value="09123456789" class="w-full bg-salon-bg border hairline focus:border-salon-bronze rounded-sm px-3.5 py-2.5 text-xs text-salon-plaster text-right outline-none" />
+            </div>
+            <div>
+              <label for="inpCity" class="block text-[11px] text-salon-muted mb-1.5">استان و شهر *</label>
+              <select id="inpCity" class="w-full bg-salon-bg border hairline focus:border-salon-bronze rounded-sm px-3.5 py-2.5 text-xs text-salon-plaster outline-none">
+                <option value="تهران">تهران</option>
+                <option value="اصفهان">اصفهان</option>
+                <option value="شیراز">شیراز</option>
+                <option value="مشهد">مشهد</option>
+                <option value="تبریز">تبریز</option>
+                <option value="کرج">کرج</option>
+                <option value="سایر شهرها">سایر شهرها</option>
+              </select>
+            </div>
+            <div>
+              <label for="inpPostal" class="block text-[11px] text-salon-muted mb-1.5">کد پستی ۱۰ رقمی</label>
+              <input type="text" id="inpPostal" dir="ltr" value="1987654321" class="w-full bg-salon-bg border hairline focus:border-salon-bronze rounded-sm px-3.5 py-2.5 text-xs text-salon-plaster text-right outline-none" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="inpAddress" class="block text-[11px] text-salon-muted mb-1.5">نشانی دقیق *</label>
+              <textarea id="inpAddress" rows="2" class="w-full bg-salon-bg border hairline focus:border-salon-bronze rounded-sm px-3.5 py-2.5 text-xs text-salon-plaster outline-none resize-none">زعفرانیه، خیابان مقدس اردبیلی، پلاک ۴۲، واحد ۶</textarea>
+            </div>
+          </div>
+
+          <!-- Delivery Tier Selection -->
+          <div>
+            <div class="text-xs font-medium text-salon-plaster mb-3">انتخاب روش ارسال و تحویل</div>
+            <div id="deliveryOptionsGrid" class="grid grid-cols-1 gap-3"></div>
+          </div>
+
+          <!-- Preferred Time Window -->
+          <div>
+            <div class="text-xs font-medium text-salon-plaster mb-2.5">بازه زمانی دلخواه برای هماهنگی تحویل</div>
+            <div class="grid grid-cols-3 gap-2.5" id="timeSlotGrid">
+              <button type="button" data-slot="صبح ۱۰ تا ۱۴" class="slot-btn py-2.5 px-2 text-xs rounded-sm border hairline text-salon-muted hover:text-salon-plaster">صبح ۱۰ تا ۱۴</button>
+              <button type="button" data-slot="عصر ۱۵ تا ۲۰" class="slot-btn py-2.5 px-2 text-xs rounded-sm border hairline-bronze bg-salon-bronze/10 text-salon-bronze">عصر ۱۵ تا ۲۰</button>
+              <button type="button" data-slot="هماهنگی تلفنی" class="slot-btn py-2.5 px-2 text-xs rounded-sm border hairline text-salon-muted hover:text-salon-plaster">هماهنگی تلفنی</button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-4 border-t hairline">
+            <button type="button" id="btnStep2Back" class="px-5 py-3 border hairline hover:border-salon-bronze/50 text-xs text-salon-muted hover:text-salon-plaster rounded-sm transition-colors">
+              → بازگشت به سبد آثار
+            </button>
+            <button type="button" id="btnStep2Next" class="px-7 py-3.5 bg-salon-bronze hover:bg-[#d3b48e] text-salon-bg text-xs font-semibold rounded-sm transition-colors">
+              ادامه به بسته‌بندی هدیه و گواهی ←
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 3: LUXURY GIFT PACKAGING & LIVE ARCHIVAL NOTE CARD -->
+        <div id="stepPanel3" class="hidden bg-salon-surface border hairline rounded-sm p-6 sm:p-8 flex flex-col gap-6">
+          <div class="border-b hairline pb-4">
+            <h2 class="font-nastaliq-v2 text-2xl sm:text-3xl text-salon-plaster">۳. بسته‌بندی هدیه و کارت یادبود</h2>
+            <p class="text-xs text-salon-muted">در صورت ارسال به عنوان هدیه، بسته با جعبه مات زغالی، روبان مخمل برنزی و کارت کتان اختصاصی آماده می‌شود.</p>
+          </div>
+
+          <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+            <!-- Controls -->
+            <div class="xl:col-span-6 flex flex-col gap-4">
+              <button type="button" id="btnToggleGiftWrap" class="w-full p-4 rounded-sm border hairline-bronze bg-salon-bronze/10 text-right flex items-start justify-between gap-3 transition-all">
+                <div>
+                  <div class="text-xs font-semibold text-salon-plaster">بسته‌بندی هدیه لوکس آرتزون</div>
+                  <div class="text-[11px] text-salon-muted mt-1 leading-5">جعبه هاردباکس زغالی، روبان مخمل برنزی، مهر موم و کارت کتان آرشیوی</div>
+                </div>
+                <span id="giftWrapPriceBadge" class="text-[11px] text-salon-bronze whitespace-nowrap font-medium">+۳۵۰,۰۰۰ ت</span>
+              </button>
+
+              <button type="button" id="btnToggleHidePrice" class="w-full p-3.5 rounded-sm border hairline bg-salon-bg/70 text-right flex items-center justify-between transition-all">
+                <span class="text-xs text-salon-plaster">حذف قیمت از فاکتور داخل بسته (مناسب هدیه)</span>
+                <span id="hidePriceStatus" class="text-[11px] text-salon-muted">خاموش</span>
+              </button>
+
+              <div>
+                <label for="inpGiftRecipient" class="block text-[11px] text-salon-muted mb-1.5">نام مخاطب هدیه یا مالک اثر</label>
+                <input type="text" id="inpGiftRecipient" maxlength="36" placeholder="مثلاً: تقدیم به نیلوفر عزیز" class="w-full bg-salon-bg border hairline focus:border-salon-bronze rounded-sm px-3.5 py-2.5 text-xs text-salon-plaster outline-none" />
+              </div>
+
+              <div>
+                <label for="inpGiftNote" class="block text-[11px] text-salon-muted mb-1.5">متن دست‌نویس روی کارت کتان (حداکثر ۱۲۰ کاراکتر)</label>
+                <textarea id="inpGiftNote" rows="3" maxlength="120" placeholder="امیدوارم این اثر آرامش و زیبایی را به فضای جدیدتان بیاورد..." class="w-full bg-salon-bg border hairline focus:border-salon-bronze rounded-sm px-3.5 py-2.5 text-xs text-salon-plaster outline-none resize-none"></textarea>
+              </div>
+            </div>
+
+            <!-- Live Archival Ivory Gift Card Preview -->
+            <div class="xl:col-span-6">
+              <div class="text-[11px] text-salon-bronze mb-2">پیش‌نمایش زنده کارت کتان ۳۰۰ گرم داخل بسته:</div>
+              <div class="bg-[#F3EEE6] text-[#1C1B19] p-6 rounded-sm border border-[#C5A47E]/70 shadow-2xl">
+                <div class="border border-[#1C1B19]/15 p-6 flex flex-col items-center text-center gap-4 min-h-[250px] justify-between">
+                  <img src="assets/web/logo_light_full.jpg" alt="ARTEZONE" class="h-10 object-contain mix-blend-multiply" />
+                  <div class="flex flex-col gap-2 my-auto">
+                    <div id="previewGiftTo" class="font-nastaliq-v2 text-2xl text-[#141413]">تقدیم با احترام</div>
+                    <p id="previewGiftText" class="text-xs text-[#5A544C] leading-7 max-w-xs">
+                      اثری دست‌ساز از پر طبیعی؛ انتخاب‌شده برای آرامش و زیبایی فضای شما.
+                    </p>
+                  </div>
+                  <div class="w-full pt-3 border-t border-[#1C1B19]/12 flex items-center justify-between text-[10px] text-[#8C7355]">
+                    <span>ARTEZONE ATELIER</span>
+                    <span>همراه با گواهی اصالت شماره‌دار</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-4 border-t hairline">
+            <button type="button" id="btnStep3Back" class="px-5 py-3 border hairline hover:border-salon-bronze/50 text-xs text-salon-muted hover:text-salon-plaster rounded-sm transition-colors">
+              → بازگشت به ارسال
+            </button>
+            <button type="button" id="btnStep3Next" class="px-7 py-3.5 bg-salon-bronze hover:bg-[#d3b48e] text-salon-bg text-xs font-semibold rounded-sm transition-colors">
+              ادامه به پرداخت و تایید نهایی ←
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 4: PAYMENT & FINAL CONFIRMATION -->
+        <div id="stepPanel4" class="hidden bg-salon-surface border hairline rounded-sm p-6 sm:p-8 flex flex-col gap-6">
+          <div class="border-b hairline pb-4">
+            <h2 class="font-nastaliq-v2 text-2xl sm:text-3xl text-salon-plaster">۴. شیوه پرداخت و ثبت نهایی سفارش</h2>
+            <p class="text-xs text-salon-muted">شیوه پرداخت دلخواه را انتخاب کنید. پس از ثبت، کد پیگیری و زمان‌بندی ساخت برایتان صادر می‌شود.</p>
+          </div>
+
+          <!-- Payment Methods -->
+          <div id="paymentMethodsGrid" class="grid grid-cols-1 gap-3"></div>
+
+          <!-- Final Review Box -->
+          <div class="p-4 bg-salon-bg border hairline rounded-sm grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+            <div>
+              <div class="text-[11px] text-salon-bronze mb-1">تحویل‌گیرنده و نشانی</div>
+              <div id="reviewRecipient" class="text-salon-plaster font-medium"></div>
+              <div id="reviewAddress" class="text-[11px] text-salon-muted mt-1 leading-6"></div>
+            </div>
+            <div>
+              <div class="text-[11px] text-salon-bronze mb-1">روش ارسال و بسته‌بندی</div>
+              <div id="reviewDelivery" class="text-salon-plaster font-medium"></div>
+              <div id="reviewGift" class="text-[11px] text-salon-muted mt-1 leading-6"></div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-4 border-t hairline">
+            <button type="button" id="btnStep4Back" class="px-5 py-3 border hairline hover:border-salon-bronze/50 text-xs text-salon-muted hover:text-salon-plaster rounded-sm transition-colors">
+              → بازگشت به هدیه و گواهی
+            </button>
+            <button type="button" id="btnConfirmOrder" class="px-8 py-3.5 bg-salon-bronze hover:bg-[#d3b48e] text-salon-bg text-xs font-semibold rounded-sm transition-colors">
+              ثبت نهایی و دریافت کد پیگیری
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- LEFT COLUMN (RTL Secondary — 35%): Sticky Architectural Order Summary -->
+      <aside class="lg:col-span-4 bg-salon-surface border hairline rounded-sm p-6 flex flex-col gap-5 lg:sticky lg:top-24">
+        <div class="flex items-center justify-between pb-3 border-b hairline">
+          <span class="text-sm font-medium text-salon-plaster">خلاصه مالی سفارش</span>
+          <span id="summaryQtyBadge" class="text-[11px] text-salon-bronze">۲ اثر</span>
+        </div>
+
+        <!-- Mini Items List -->
+        <div id="summaryMiniItems" class="flex flex-col gap-3 max-h-56 overflow-y-auto pl-1"></div>
+
+        <!-- Collector VIP Promo Code -->
+        <div class="pt-3 border-t hairline">
+          <label for="promoInput" class="block text-[11px] text-salon-muted mb-1.5">کد تخفیف کلکسیونر (تست: <span class="font-mono text-salon-bronze">ARTEZONE10</span>)</label>
+          <div class="flex gap-2">
+            <input type="text" id="promoInput" dir="ltr" placeholder="ARTEZONE10" class="flex-1 bg-salon-bg border hairline focus:border-salon-bronze rounded-sm px-3 py-2 text-xs text-salon-plaster outline-none uppercase" />
+            <button type="button" id="btnApplyPromo" class="px-3.5 py-2 bg-salon-elevated hover:border-salon-bronze border hairline text-xs text-salon-bronze rounded-sm transition-colors">اعمال</button>
+          </div>
+          <div id="promoAppliedMsg" class="hidden text-[11px] text-emerald-400 mt-1.5"></div>
+        </div>
+
+        <!-- Totals Ledger -->
+        <div class="pt-4 border-t hairline flex flex-col gap-2.5 text-xs">
+          <div class="flex justify-between text-salon-muted">
+            <span>جمع آثار انتخابی</span>
+            <span id="ledgerSubtotal" class="text-salon-plaster">۰ تومان</span>
+          </div>
+          <div class="flex justify-between text-salon-muted">
+            <span>ارسال و بسته‌بندی ایمن</span>
+            <span id="ledgerShipping" class="text-salon-plaster">رایگان</span>
+          </div>
+          <div class="flex justify-between text-salon-muted">
+            <span>بسته‌بندی هدیه لوکس</span>
+            <span id="ledgerGift" class="text-salon-plaster">۰ تومان</span>
+          </div>
+          <div id="ledgerDiscountRow" class="hidden flex justify-between text-emerald-400">
+            <span>تخفیف کلکسیونر (۱۰٪)</span>
+            <span id="ledgerDiscount">۰ تومان</span>
+          </div>
+          <div class="flex items-end justify-between pt-3 mt-1 border-t hairline">
+            <span class="text-xs font-medium text-salon-plaster">مبلغ قابل پرداخت</span>
+            <div class="text-left">
+              <div id="ledgerTotal" class="text-xl font-semibold text-salon-bronze">۰</div>
+              <div class="text-[10px] text-salon-muted">تومان</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Estimated Timeline Assurance -->
+        <div class="p-3.5 bg-salon-bg/80 border hairline rounded-sm text-[11px] text-salon-muted leading-6">
+          <div class="text-salon-bronze font-medium mb-1">زمان‌بندی آماده‌سازی دست‌ساز</div>
+          سفارش شما طی <strong class="text-salon-plaster font-medium">۵ تا ۷ روز کاری</strong> در آتلیه آرتزون تکمیل، شماره‌گذاری و با بیمه کامل ارسال می‌شود.
+        </div>
+      </aside>
+    </div>
+
+    <!-- ORDER SUCCESS CONFIRMATION VIEW (Hidden until Step 4 Confirmed) -->
+    <section id="orderSuccessView" class="hidden max-w-3xl mx-auto w-full bg-salon-surface border hairline-bronze rounded-sm p-8 sm:p-12 text-center flex flex-col items-center gap-6">
+      <div class="w-14 h-14 rounded-sm bg-salon-bronze/15 border hairline-bronze flex items-center justify-center text-salon-bronze text-2xl">✓</div>
+      <div>
+        <div class="text-[11px] tracking-widest text-salon-bronze uppercase">ORDER CONFIRMED • ARTEZONE ATELIER</div>
+        <h2 class="font-nastaliq-v2 text-4xl text-salon-plaster mt-1">سفارش شما با احترام ثبت شد</h2>
+        <p class="text-xs text-salon-muted mt-2 leading-7">
+          کد پیگیری اختصاصی شما صادر شد. کارشناس آتلیه آرتزون پیش از شروع قاب‌گیری جهت تایید نهایی با شما تماس می‌گیرد.
+        </p>
+      </div>
+
+      <div class="w-full bg-salon-bg border hairline rounded-sm p-5 grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs">
+        <div><span class="text-[10px] text-salon-muted block">کد پیگیری</span><span id="confOrderCode" class="text-salon-bronze font-semibold font-mono mt-1 block">AZ-ORD-8492</span></div>
+        <div><span class="text-[10px] text-salon-muted block">تحویل‌گیرنده</span><span id="confName" class="text-salon-plaster font-medium mt-1 block"></span></div>
+        <div><span class="text-[10px] text-salon-muted block">روش پرداخت</span><span id="confPay" class="text-salon-plaster font-medium mt-1 block"></span></div>
+        <div><span class="text-[10px] text-salon-muted block">مبلغ نهایی</span><span id="confTotal" class="text-salon-bronze font-semibold mt-1 block"></span></div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+        <button type="button" id="btnCopyReceipt" class="px-6 py-3 bg-salon-bronze hover:bg-[#d3b48e] text-salon-bg text-xs font-semibold rounded-sm transition-colors">
+          کپی رسید سفارش برای واتساپ
+        </button>
+        <button type="button" id="btnNewOrderDemo" class="px-6 py-3 border hairline hover:border-salon-bronze/60 text-xs text-salon-plaster rounded-sm transition-colors">
+          بازگشت به صفحه سبد خرید
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-12 border-t hairline bg-salon-surface/50">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-10 py-7 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <img src="assets/web/logo_dark_full.jpg" alt="آرتزون" class="h-8 object-contain rounded-sm opacity-90" />
+        <span class="text-xs text-salon-muted">تسویه‌حساب اختصاصی آرتزون • نسخه وب نئومینیمال</span>
+      </div>
+      <div class="text-[11px] text-salon-muted">صفحه ۴ از مجموعه صفحات وب آرتزون</div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div id="toastBox" class="pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 z-50 opacity-0 translate-y-3 transition-all duration-300">
+    <div id="toastMessage" class="bg-salon-elevated border hairline-bronze text-salon-plaster text-xs px-5 py-3 rounded-sm shadow-2xl"></div>
+  </div>
+
+  <script>
+    const QUICK_CATALOG = [
+      {
+        id: 'golden-ascent',
+        title: 'اوجِ طلایی',
+        color: 'کرم طلایی',
+        size: '۸۰×۸۰',
+        frame: 'مشکی مات',
+        price: 9400000,
+        thumb: 'assets/web/art1_main.jpg',
+      },
+      {
+        id: 'halo-of-silence',
+        title: 'هاله سکوت',
+        color: 'سفید استخوانی',
+        size: '۶۰×۶۰',
+        frame: 'چوب گردو',
+        price: 6400000,
+        thumb: 'assets/web/art2_main.jpg',
+      },
+      {
+        id: 'expanse-of-calm',
+        title: 'پهنه آرامش',
+        color: 'سفید استخوانی',
+        size: '۱۲۰×۶۰',
+        frame: 'برنز مات',
+        price: 10900000,
+        thumb: 'assets/web/art3_main.jpg',
+      },
+    ];
+
+    const DELIVERY_OPTIONS = [
+      { id: 'vip-tehran', title: 'ارسال VIP با نصب تخصصی در تهران', desc: 'حمل با خودروی اختصاصی گالری + تراز لیزری و نصب روی دیوار توسط تیم آرتزون (رایگان بالای ۱۰ میلیون)', cost: 450000, freeOver: 10000000 },
+      { id: 'insured-iran', title: 'بسته‌بندی صادراتی و ارسال بیمه‌شده سراسر ایران', desc: 'کارتن دوجداره و فوم محافظ گوشه‌گیر با بیمه کامل سلامت فیزیکی تا تحویل درب منزل', cost: 350000, freeOver: 15000000 },
+      { id: 'atelier-pickup', title: 'تحویل حضوری از آتلیه آرتزون', desc: 'امکان مشاهده مستقیم اثر زیر نور گالری پیش از بسته‌بندی و تحویل', cost: 0, freeOver: 0 },
+    ];
+
+    const PAYMENT_OPTIONS = [
+      { id: 'online', title: 'پرداخت امن اینترنتی (کلیه کارت‌های عضو شتاب)', desc: 'تایید آنی سفارش و شروع اولویت‌دار ساخت در آتلیه' },
+      { id: 'deposit', title: 'پیش‌پرداخت ۵۰٪ ساخت اثر (کارت‌به‌کارت)', desc: 'نیمی از مبلغ هنگام ثبت سفارش و تسویه نهایی پس از ارسال عکس اثر آماده' },
+      { id: 'cod', title: 'پرداخت در محل هنگام تحویل (ویژه تهران)', desc: 'تسویه با دستگاه کارت‌خوان سیار پس از تحویل و نصب اثر' },
+    ];
+
+    const STEPS_META = [
+      { num: 1, label: 'سبد آثار' },
+      { num: 2, label: 'ارسال و نصب' },
+      { num: 3, label: 'هدیه و گواهی' },
+      { num: 4, label: 'پرداخت نهایی' },
+    ];
+
+    const state = {
+      step: 1,
+      cart: [
+        { ...QUICK_CATALOG[0], key: 'item_1', qty: 1 },
+        { ...QUICK_CATALOG[1], key: 'item_2', qty: 1 },
+      ],
+      deliveryId: 'vip-tehran',
+      timeSlot: 'عصر ۱۵ تا ۲۰',
+      giftWrap: true,
+      hidePrice: false,
+      giftTo: '',
+      giftNote: '',
+      paymentId: 'online',
+      promoCode: '',
+      discountRate: 0,
+    };
+
+    function toFaDigits(v) { return String(v).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]); }
+    function formatToman(n) { return toFaDigits(Math.round(n).toLocaleString('en-US')); }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastMessage').textContent = msg;
+      box.classList.remove('opacity-0', 'translate-y-3');
+      box.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-3');
+        box.classList.remove('opacity-100', 'translate-y-0');
+      }, 2600);
+    }
+
+    function computeTotals() {
+      const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const del = DELIVERY_OPTIONS.find(d => d.id === state.deliveryId) || DELIVERY_OPTIONS[0];
+      const shipping = subtotal === 0 ? 0 : (del.freeOver > 0 && subtotal >= del.freeOver ? 0 : del.cost);
+      const giftFee = state.giftWrap && subtotal > 0 ? 350000 : 0;
+      const discount = Math.round(subtotal * state.discountRate);
+      const total = Math.max(0, subtotal + shipping + giftFee - discount);
+      return { subtotal, shipping, giftFee, discount, total, del };
+    }
+
+    function renderStepper() {
+      const bar = document.getElementById('stepperBar');
+      bar.innerHTML = '';
+      STEPS_META.forEach(s => {
+        const isCurrent = s.num === state.step;
+        const isDone = s.num < state.step;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `flex items-center gap-2 px-3 py-2 rounded-sm border text-right transition-all ${
+          isCurrent ? 'hairline-bronze bg-salon-bronze/15 text-salon-bronze'
+          : isDone ? 'hairline bg-salon-elevated text-salon-plaster'
+          : 'hairline bg-salon-surface/50 text-salon-muted'
+        }`;
+        btn.innerHTML = `
+          <span class="w-5 h-5 rounded-sm flex items-center justify-center text-[10px] font-semibold ${isCurrent ? 'bg-salon-bronze text-salon-bg' : isDone ? 'bg-salon-bronze/30 text-salon-bronze' : 'bg-salon-bg text-salon-muted'}">${isDone ? '✓' : toFaDigits(s.num)}</span>
+          <span class="text-[11px] font-medium whitespace-nowrap">${s.label}</span>
+        `;
+        btn.addEventListener('click', () => {
+          if (state.cart.length === 0 && s.num > 1) {
+            showToast('ابتدا حداقل یک اثر به سبد خرید اضافه کنید');
+            return;
+          }
+          state.step = s.num;
+          renderAll();
+        });
+        bar.appendChild(btn);
+      });
+    }
+
+    function renderStep1Cart() {
+      const box = document.getElementById('cartListContainer');
+      const totalQty = state.cart.reduce((s, i) => s + i.qty, 0);
+      document.getElementById('step1ItemCount').textContent = `${toFaDigits(totalQty)} اثر`;
+
+      if (state.cart.length === 0) {
+        box.innerHTML = `<div class="py-10 text-center text-xs text-salon-muted border hairline rounded-sm bg-salon-bg/50">سبد خرید خالی است — از پیشنهادهای پایین یک اثر اضافه کنید.</div>`;
+      } else {
+        box.innerHTML = '';
+        state.cart.forEach(item => {
+          const row = document.createElement('div');
+          row.className = 'flex flex-col sm:flex-row sm:items-center gap-4 p-4 bg-salon-bg border hairline rounded-sm';
+          row.innerHTML = `
+            <img src="${item.thumb}" alt="${item.title}" class="w-20 h-24 object-cover rounded-sm border hairline shrink-0" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div class="font-nastaliq-v2 text-2xl text-salon-plaster leading-none">${item.title}</div>
+                <button type="button" data-rm class="text-[11px] text-salon-muted hover:text-red-400">حذف</button>
+              </div>
+              <div class="text-xs text-salon-muted mt-1">${item.color} • ابعاد ${item.size} سم • قاب ${item.frame}</div>
+              <div class="flex items-center justify-between mt-3">
+                <div class="flex items-center gap-2 border hairline rounded-sm px-2 py-1 text-xs bg-salon-surface">
+                  <button type="button" data-dec class="px-1.5 text-salon-muted hover:text-salon-plaster">−</button>
+                  <span class="w-4 text-center">${toFaDigits(item.qty)}</span>
+                  <button type="button" data-inc class="px-1.5 text-salon-muted hover:text-salon-plaster">+</button>
+                </div>
+                <span class="text-sm font-semibold text-salon-bronze">${formatToman(item.price * item.qty)} تومان</span>
+              </div>
+            </div>
+          `;
+          row.querySelector('[data-rm]').addEventListener('click', () => { state.cart = state.cart.filter(c => c.key !== item.key); renderAll(); });
+          row.querySelector('[data-inc]').addEventListener('click', () => { item.qty += 1; renderAll(); });
+          row.querySelector('[data-dec]').addEventListener('click', () => {
+            if (item.qty > 1) item.qty -= 1;
+            else state.cart = state.cart.filter(c => c.key !== item.key);
+            renderAll();
+          });
+          box.appendChild(row);
+        });
+      }
+
+      // Quick add strip
+      const strip = document.getElementById('quickAddStrip');
+      strip.innerHTML = '';
+      QUICK_CATALOG.forEach(prod => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'flex items-center gap-3 p-2.5 bg-salon-bg border hairline hover:border-salon-bronze/50 rounded-sm text-right transition-colors';
+        card.innerHTML = `
+          <img src="${prod.thumb}" alt="${prod.title}" class="w-12 h-14 object-cover rounded-sm border hairline shrink-0" />
+          <div class="min-w-0 flex-1">
+            <div class="text-xs font-medium text-salon-plaster truncate">${prod.title}</div>
+            <div class="text-[10px] text-salon-muted">${prod.color} • ${prod.size}</div>
+            <div class="text-[11px] text-salon-bronze mt-0.5">+ افزودن (${formatToman(prod.price)} ت)</div>
+          </div>
+        `;
+        card.addEventListener('click', () => {
+          const ex = state.cart.find(c => c.id === prod.id);
+          if (ex) ex.qty += 1;
+          else state.cart.push({ ...prod, key: `${prod.id}_${Date.now()}`, qty: 1 });
+          renderAll();
+          showToast(`اثر «${prod.title}» به سبد اضافه شد`);
+        });
+        strip.appendChild(card);
+      });
+    }
+
+    function renderDeliveryAndPayment() {
+      const { subtotal } = computeTotals();
+      const dGrid = document.getElementById('deliveryOptionsGrid');
+      dGrid.innerHTML = '';
+      DELIVERY_OPTIONS.forEach(opt => {
+        const active = opt.id === state.deliveryId;
+        const isFree = opt.cost === 0 || (opt.freeOver > 0 && subtotal >= opt.freeOver);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `p-4 rounded-sm border text-right flex items-start justify-between gap-4 transition-all ${active ? 'hairline-bronze bg-salon-bronze/10' : 'hairline bg-salon-bg/60 hover:border-salon-bronze/40'}`;
+        btn.innerHTML = `
+          <div>
+            <div class="text-xs font-semibold text-salon-plaster">${opt.title}</div>
+            <div class="text-[11px] text-salon-muted mt-1 leading-6">${opt.desc}</div>
+          </div>
+          <span class="text-xs font-medium whitespace-nowrap ${isFree ? 'text-emerald-400' : 'text-salon-bronze'}">${isFree ? 'رایگان' : formatToman(opt.cost) + ' ت'}</span>
+        `;
+        btn.addEventListener('click', () => { state.deliveryId = opt.id; renderAll(); });
+        dGrid.appendChild(btn);
+      });
+
+      const pGrid = document.getElementById('paymentMethodsGrid');
+      pGrid.innerHTML = '';
+      PAYMENT_OPTIONS.forEach(opt => {
+        const active = opt.id === state.paymentId;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `p-4 rounded-sm border text-right flex items-start justify-between gap-4 transition-all ${active ? 'hairline-bronze bg-salon-bronze/10' : 'hairline bg-salon-bg/60 hover:border-salon-bronze/40'}`;
+        btn.innerHTML = `
+          <div>
+            <div class="text-xs font-semibold text-salon-plaster">${opt.title}</div>
+            <div class="text-[11px] text-salon-muted mt-1">${opt.desc}</div>
+          </div>
+          <span class="w-4 h-4 rounded-sm border flex items-center justify-center text-[10px] ${active ? 'border-salon-bronze bg-salon-bronze text-salon-bg' : 'border-white/25'}">${active ? '✓' : ''}</span>
+        `;
+        btn.addEventListener('click', () => { state.paymentId = opt.id; renderAll(); });
+        pGrid.appendChild(btn);
+      });
+    }
+
+    function renderGiftPreview() {
+      const btnWrap = document.getElementById('btnToggleGiftWrap');
+      btnWrap.className = `w-full p-4 rounded-sm border text-right flex items-start justify-between gap-3 transition-all ${state.giftWrap ? 'hairline-bronze bg-salon-bronze/10' : 'hairline bg-salon-bg/60 hover:border-salon-bronze/40'}`;
+      document.getElementById('giftWrapPriceBadge').textContent = state.giftWrap ? 'فعال (+۳۵۰,۰۰۰ ت)' : '+۳۵۰,۰۰۰ ت';
+
+      const btnHide = document.getElementById('btnToggleHidePrice');
+      btnHide.className = `w-full p-3.5 rounded-sm border text-right flex items-center justify-between transition-all ${state.hidePrice ? 'hairline-bronze bg-salon-bronze/10' : 'hairline bg-salon-bg/70'}`;
+      document.getElementById('hidePriceStatus').textContent = state.hidePrice ? 'روشن' : 'خاموش';
+      document.getElementById('hidePriceStatus').className = `text-[11px] ${state.hidePrice ? 'text-salon-bronze font-medium' : 'text-salon-muted'}`;
+
+      document.getElementById('previewGiftTo').textContent = state.giftTo.trim() || 'تقدیم با احترام';
+      document.getElementById('previewGiftText').textContent = state.giftNote.trim() || 'اثری دست‌ساز از پر طبیعی؛ انتخاب‌شده برای آرامش و زیبایی فضای شما.';
+    }
+
+    function renderSummaryAndPanels() {
+      // Panels visibility
+      [1, 2, 3, 4].forEach(n => {
+        document.getElementById(`stepPanel${n}`).classList.toggle('hidden', state.step !== n);
+      });
+
+      const { subtotal, shipping, giftFee, discount, total, del } = computeTotals();
+      const totalQty = state.cart.reduce((s, i) => s + i.qty, 0);
+
+      document.getElementById('summaryQtyBadge').textContent = `${toFaDigits(totalQty)} اثر`;
+      document.getElementById('ledgerSubtotal').textContent = `${formatToman(subtotal)} تومان`;
+      document.getElementById('ledgerShipping').textContent = shipping === 0 ? 'رایگان' : `${formatToman(shipping)} تومان`;
+      document.getElementById('ledgerGift').textContent = giftFee === 0 ? '۰ تومان' : `${formatToman(giftFee)} تومان`;
+
+      const discRow = document.getElementById('ledgerDiscountRow');
+      if (discount > 0) {
+        discRow.classList.remove('hidden');
+        document.getElementById('ledgerDiscount').textContent = `−${formatToman(discount)} تومان`;
+      } else {
+        discRow.classList.add('hidden');
+      }
+      document.getElementById('ledgerTotal').textContent = formatToman(total);
+
+      // Mini items
+      const mini = document.getElementById('summaryMiniItems');
+      mini.innerHTML = '';
+      state.cart.forEach(item => {
+        const div = document.createElement('div');
+        div.className = 'flex items-center gap-3 text-xs';
+        div.innerHTML = `
+          <img src="${item.thumb}" alt="${item.title}" class="w-11 h-12 object-cover rounded-sm border hairline shrink-0" />
+          <div class="flex-1 min-w-0">
+            <div class="text-salon-plaster font-medium truncate">${item.title} (${toFaDigits(item.qty)}×)</div>
+            <div class="text-[10px] text-salon-muted">${item.color} • ${item.size}</div>
+          </div>
+          <span class="text-[11px] text-salon-bronze shrink-0">${formatToman(item.price * item.qty)} ت</span>
+        `;
+        mini.appendChild(div);
+      });
+
+      // Step 4 Review Summary
+      document.getElementById('reviewRecipient').textContent = `${document.getElementById('inpFullName').value || '—'} • ${document.getElementById('inpPhone').value || '—'}`;
+      document.getElementById('reviewAddress').textContent = `${document.getElementById('inpCity').value}، ${document.getElementById('inpAddress').value || '—'}`;
+      document.getElementById('reviewDelivery').textContent = `${del.title} (${state.timeSlot})`;
+      document.getElementById('reviewGift').textContent = state.giftWrap
+        ? `بسته‌بندی هدیه لوکس فعال${state.hidePrice ? ' • بدون درج قیمت در فاکتور' : ''}`
+        : 'بسته‌بندی استاندارد گالری همراه با گواهی اصالت';
+    }
+
+    function renderAll() {
+      renderStepper();
+      renderStep1Cart();
+      renderDeliveryAndPayment();
+      renderGiftPreview();
+      renderSummaryAndPanels();
+    }
+
+    // --- NAVIGATION & FORM EVENTS ---
+    document.getElementById('btnStep1Next').addEventListener('click', () => {
+      if (state.cart.length === 0) { showToast('سبد خرید خالی است'); return; }
+      state.step = 2; renderAll(); window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    document.getElementById('btnStep2Back').addEventListener('click', () => { state.step = 1; renderAll(); });
+    document.getElementById('btnStep2Next').addEventListener('click', () => {
+      if (!document.getElementById('inpFullName').value.trim() || !document.getElementById('inpPhone').value.trim() || !document.getElementById('inpAddress').value.trim()) {
+        showToast('لطفاً نام، شماره همراه و نشانی تحویل را کامل کنید');
+        return;
+      }
+      state.step = 3; renderAll(); window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    document.getElementById('btnStep3Back').addEventListener('click', () => { state.step = 2; renderAll(); });
+    document.getElementById('btnStep3Next').addEventListener('click', () => { state.step = 4; renderAll(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    document.getElementById('btnStep4Back').addEventListener('click', () => { state.step = 3; renderAll(); });
+
+    document.querySelectorAll('.slot-btn').forEach(b => {
+      b.addEventListener('click', () => {
+        state.timeSlot = b.dataset.slot;
+        document.querySelectorAll('.slot-btn').forEach(x => {
+          const active = x.dataset.slot === state.timeSlot;
+          x.className = `slot-btn py-2.5 px-2 text-xs rounded-sm border transition-colors ${active ? 'hairline-bronze bg-salon-bronze/10 text-salon-bronze' : 'hairline text-salon-muted hover:text-salon-plaster'}`;
+        });
+        renderSummaryAndPanels();
+      });
+    });
+
+    document.getElementById('btnToggleGiftWrap').addEventListener('click', () => { state.giftWrap = !state.giftWrap; renderAll(); });
+    document.getElementById('btnToggleHidePrice').addEventListener('click', () => { state.hidePrice = !state.hidePrice; renderAll(); });
+    document.getElementById('inpGiftRecipient').addEventListener('input', e => { state.giftTo = e.target.value; renderGiftPreview(); });
+    document.getElementById('inpGiftNote').addEventListener('input', e => { state.giftNote = e.target.value; renderGiftPreview(); });
+
+    document.getElementById('btnApplyPromo').addEventListener('click', () => {
+      const code = document.getElementById('promoInput').value.trim().toUpperCase();
+      const msg = document.getElementById('promoAppliedMsg');
+      if (code === 'ARTEZONE10') {
+        state.promoCode = code;
+        state.discountRate = 0.10;
+        msg.textContent = 'کد تخفیف ۱۰٪ کلکسیونر با موفقیت اعمال شد';
+        msg.classList.remove('hidden');
+        renderAll();
+        showToast('تخفیف ۱۰٪ کلکسیونر اعمال شد');
+      } else {
+        showToast('برای تست از کد ARTEZONE10 استفاده کنید');
+      }
+    });
+
+    document.getElementById('btnConfirmOrder').addEventListener('click', () => {
+      const { total } = computeTotals();
+      const payObj = PAYMENT_OPTIONS.find(p => p.id === state.paymentId) || PAYMENT_OPTIONS[0];
+      const code = `AZ-ORD-${Math.floor(1000 + Math.random() * 9000)}`;
+      document.getElementById('confOrderCode').textContent = code;
+      document.getElementById('confName').textContent = document.getElementById('inpFullName').value.trim();
+      document.getElementById('confPay').textContent = payObj.title.split('(')[0].trim();
+      document.getElementById('confTotal').textContent = `${formatToman(total)} تومان`;
+      document.getElementById('checkoutWorkspace').classList.add('hidden');
+      document.getElementById('orderSuccessView').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      showToast('سفارش شما با موفقیت ثبت شد');
+    });
+
+    document.getElementById('btnCopyReceipt').addEventListener('click', () => {
+      const code = document.getElementById('confOrderCode').textContent;
+      const total = document.getElementById('confTotal').textContent;
+      const itemsText = state.cart.map(i => `- ${i.title} (${i.color}، ${i.size} سم، قاب ${i.frame}) ×${i.qty}`).join('\n');
+      const receipt = `رسید سفارش آرتزون (${code})\n${itemsText}\nمبلغ نهایی: ${total}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(receipt).then(() => showToast('رسید سفارش برای ارسال در واتساپ کپی شد'));
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = receipt;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        showToast('رسید سفارش برای ارسال در واتساپ کپی شد');
+      }
+    });
+
+    document.getElementById('btnNewOrderDemo').addEventListener('click', () => {
+      state.step = 1;
+      document.getElementById('orderSuccessView').classList.add('hidden');
+      document.getElementById('checkoutWorkspace').classList.remove('hidden');
+      renderAll();
+    });
+
+    document.querySelectorAll('[data-nav-page]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        showToast(`صفحه «${btn.dataset.navPage}» در پکیج چندصفحه‌ای نسخه وب موجود یا در صف ساخت است`);
+      });
+    });
+
+    renderAll();
+  </script>
+
+<script>
+  (function wireMultiPageNavigation() {
+    const PAGE_ROUTES = {
+      'صفحه اصلی': 'index.html',
+      'گالری و فروشگاه': 'shop.html',
+      'استودیو تجسم روی دیوار': 'studio.html',
+      'جزئیات اثر': 'product.html',
+      'سبد خرید و تسویه‌حساب': 'checkout.html',
+      'داستان برند': 'index.html#craftCompare',
+      'سفارش اختصاصی': 'studio.html'
+    };
+
+    document.querySelectorAll('[data-nav-page]').forEach(btn => {
+      const target = PAGE_ROUTES[btn.dataset.navPage];
+      if (!target) return;
+      const clone = btn.cloneNode(true);
+      btn.parentNode.replaceChild(clone, btn);
+      clone.addEventListener('click', () => { window.location.href = target; });
+    });
+
+    const checkoutBtn = document.getElementById('btnCheckoutNext');
+    if (checkoutBtn) {
+      const clone = checkoutBtn.cloneNode(true);
+      checkoutBtn.parentNode.replaceChild(clone, checkoutBtn);
+      clone.addEventListener('click', () => { window.location.href = 'checkout.html'; });
+    }
+  })();
+</script>
+
+</body>
+</html>
