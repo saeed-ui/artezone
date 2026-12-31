@@ -101,20 +101,19 @@
   <!-- Top Nu-Minimal Header (Consistent Multi-Page Web Architecture) -->
   <header class="sticky top-0 z-40 bg-salon-bg/92 backdrop-blur-md border-b hairline">
     <div class="max-w-[1600px] mx-auto px-5 lg:px-10 h-16 flex items-center justify-between gap-6">
-      <div class="flex items-center gap-3.5 shrink-0">
-        <img src="assets/web/logo_dark_icon.png" alt="آرتزون" class="h-8 w-8 object-contain opacity-95" />
+      <a href="index.html" class="flex items-center gap-3.5 shrink-0 hover:opacity-90 transition-opacity">
+        <img src="assets/web_assets/logo_dark_icon.png" alt="آرتزون" class="h-8 w-8 object-contain opacity-95" />
         <div class="flex flex-col leading-none">
           <span class="text-sm font-medium tracking-[0.22em] text-salon-plaster">ARTEZONE</span>
           <span class="text-[11px] text-salon-muted mt-1">گالری آثار پر طبیعی</span>
-        </div>
-      </div>
+        </div></a>
 
-      <nav class="hidden md:flex items-center gap-8 text-[13px] text-salon-muted">
-        <button type="button" data-nav-page="صفحه اصلی" class="hover:text-salon-plaster transition-colors py-1">صفحه اصلی</button>
-        <button type="button" aria-current="page" class="text-salon-bronze font-medium border-b border-salon-bronze pb-1">گالری و فروشگاه</button>
-        <button type="button" data-nav-page="استودیو تجسم روی دیوار" class="hover:text-salon-plaster transition-colors py-1">استودیو تجسم روی دیوار</button>
-        <button type="button" data-nav-page="داستان برند" class="hover:text-salon-plaster transition-colors py-1">داستان برند</button>
-        <button type="button" data-nav-page="سفارش اختصاصی" class="hover:text-salon-plaster transition-colors py-1">سفارش اختصاصی</button>
+      <nav class="hidden md:flex items-center gap-7 text-[13px] text-salon-muted">
+        <a href="index.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">صفحه اصلی</a>
+        <a href="shop.html" aria-current="page" class="text-salon-bronze font-medium border-b border-salon-bronze pb-1 whitespace-nowrap">گالری و فروشگاه</a>
+        <a href="studio.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">استودیو تجسم روی دیوار</a>
+        <a href="product.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">جزئیات اثر</a>
+        <a href="checkout.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">سبد خرید و تسویه‌حساب</a>
       </nav>
 
       <div class="flex items-center gap-2.5">
@@ -448,7 +447,7 @@
   <footer class="mt-12 border-t hairline bg-salon-surface/50">
     <div class="max-w-[1600px] mx-auto px-5 lg:px-10 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div class="flex items-center gap-3">
-        <img src="assets/web/logo_dark_full.jpg" alt="آرتزون" class="h-9 object-contain rounded-sm opacity-90" />
+        <img src="assets/web_assets/logo_dark_full.jpg" alt="آرتزون" class="h-9 object-contain rounded-sm opacity-90" />
         <span class="text-xs text-salon-muted">گالری تابلوهای دست‌ساز پر طبیعی • نسخه وب نئومینیمال</span>
       </div>
       <div class="text-[11px] text-salon-muted">صفحه ۲ از مجموعه صفحات وب آرتزون</div>
@@ -470,10 +469,10 @@
         orient: 'square',
         orientLabel: 'مربعی',
         desc: 'چیدمان مجسمه‌گونه بال‌های روبه‌بالا با بازی نور و سایه عمیق روی پرهای طبیعی؛ نقطه کانونی خیره‌کننده برای سالن پذیرایی و بالای کنسول.',
-        macro: 'assets/web/art1_macro.jpg',
+        macro: 'assets/web_assets/art1_macro.jpg',
         photos: {
-          'cream-gold': 'assets/web/art1_main.jpg',
-          'bone-white': 'assets/web/art1_white.jpg',
+          'cream-gold': 'assets/web_assets/art1_main.jpg',
+          'bone-white': 'assets/web_assets/art1_white.jpg',
         },
         sizes: [
           { label: '۶۰×۶۰', area: 3600, price: 6800000, sofa: 'مبل ۲ نفره / کنسول' },
@@ -488,10 +487,10 @@
         orient: 'square',
         orientLabel: 'مربعی',
         desc: 'توازن شعاعی صدها پر طبیعی با مرکزیت آرام‌بخش؛ ایده‌آل برای فضاهای مینیمال، نشیمن مدرن و دیوارهای بافت‌دار تیره.',
-        macro: 'assets/web/art2_macro.jpg',
+        macro: 'assets/web_assets/art2_macro.jpg',
         photos: {
-          'cream-gold': 'assets/web/art2_gold.jpg',
-          'bone-white': 'assets/web/art2_main.jpg',
+          'cream-gold': 'assets/web_assets/art2_gold.jpg',
+          'bone-white': 'assets/web_assets/art2_main.jpg',
         },
         sizes: [
           { label: '۶۰×۶۰', area: 3600, price: 6400000, sofa: 'کنار آباژور / فضای مطالعه' },
@@ -506,10 +505,10 @@
         orient: 'horizontal',
         orientLabel: 'افقی عریض',
         desc: 'فرم افقی کشیده با ریتم بال‌های گشوده؛ طراحی‌شده برای هماهنگی کامل با عرض مبل‌های سه‌نفره، ال و بالای تخت‌خواب لوکس.',
-        macro: 'assets/web/art3_macro.jpg',
+        macro: 'assets/web_assets/art3_macro.jpg',
         photos: {
-          'cream-gold': 'assets/web/art3_gold.jpg',
-          'bone-white': 'assets/web/art3_main.jpg',
+          'cream-gold': 'assets/web_assets/art3_gold.jpg',
+          'bone-white': 'assets/web_assets/art3_main.jpg',
         },
         sizes: [
           { label: '۱۰۰×۵۰', area: 5000, price: 8200000, sofa: 'مبل ۲ نفره / بالای تخت' },
@@ -1080,16 +1079,9 @@
     document.getElementById('btnCloseCart').addEventListener('click', () => document.getElementById('cartDrawer').classList.add('hidden'));
     document.getElementById('cartDrawer').addEventListener('click', e => { if (e.target.id === 'cartDrawer') document.getElementById('cartDrawer').classList.add('hidden'); });
 
-    document.getElementById('btnCheckoutNext').addEventListener('click', () => {
-      if (state.cart.length === 0) { showToast('ابتدا اثری به سبد خرید اضافه کنید'); return; }
-      document.getElementById('cartDrawer').classList.add('hidden');
-      showToast('صفحه تسویه‌حساب در پله‌های بعدی نسخه وب ساخته می‌شود');
-    });
+    document.getElementById('btnCheckoutNext').addEventListener('click', () => { window.location.href = 'checkout.html'; });
 
-    document.querySelectorAll('[data-nav-page]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        showToast(`صفحه «${btn.dataset.navPage}» در پکیج چندصفحه‌ای نسخه وب موجود یا در صف ساخت است`);
-      });
+    // Navigation uses real multi-page href links.
     });
 
     // Init
@@ -1098,35 +1090,5 @@
     renderWishlist();
     renderCart();
   </script>
-
-<script>
-  (function wireMultiPageNavigation() {
-    const PAGE_ROUTES = {
-      'صفحه اصلی': 'index.html',
-      'گالری و فروشگاه': 'shop.html',
-      'استودیو تجسم روی دیوار': 'studio.html',
-      'جزئیات اثر': 'product.html',
-      'سبد خرید و تسویه‌حساب': 'checkout.html',
-      'داستان برند': 'index.html#craftCompare',
-      'سفارش اختصاصی': 'studio.html'
-    };
-
-    document.querySelectorAll('[data-nav-page]').forEach(btn => {
-      const target = PAGE_ROUTES[btn.dataset.navPage];
-      if (!target) return;
-      const clone = btn.cloneNode(true);
-      btn.parentNode.replaceChild(clone, btn);
-      clone.addEventListener('click', () => { window.location.href = target; });
-    });
-
-    const checkoutBtn = document.getElementById('btnCheckoutNext');
-    if (checkoutBtn) {
-      const clone = checkoutBtn.cloneNode(true);
-      checkoutBtn.parentNode.replaceChild(clone, checkoutBtn);
-      clone.addEventListener('click', () => { window.location.href = 'checkout.html'; });
-    }
-  })();
-</script>
-
 </body>
 </html>

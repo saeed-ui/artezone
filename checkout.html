@@ -64,20 +64,19 @@
   <!-- Top Nu-Minimal Header -->
   <header class="sticky top-0 z-40 bg-salon-bg/92 backdrop-blur-md border-b hairline">
     <div class="max-w-[1520px] mx-auto px-5 lg:px-10 h-16 flex items-center justify-between gap-6">
-      <div class="flex items-center gap-3.5 shrink-0">
-        <img src="assets/web/logo_dark_icon.png" alt="آرتزون" class="h-8 w-8 object-contain opacity-95" />
+      <a href="index.html" class="flex items-center gap-3.5 shrink-0 hover:opacity-90 transition-opacity">
+        <img src="assets/web_assets/logo_dark_icon.png" alt="آرتزون" class="h-8 w-8 object-contain opacity-95" />
         <div class="flex flex-col leading-none">
           <span class="text-sm font-medium tracking-[0.22em] text-salon-plaster">ARTEZONE</span>
           <span class="text-[11px] text-salon-muted mt-1">ثبت سفارش و تسویه‌حساب</span>
-        </div>
-      </div>
+        </div></a>
 
-      <nav class="hidden md:flex items-center gap-8 text-[13px] text-salon-muted">
-        <button type="button" data-nav-page="صفحه اصلی" class="hover:text-salon-plaster transition-colors py-1">صفحه اصلی</button>
-        <button type="button" data-nav-page="گالری و فروشگاه" class="hover:text-salon-plaster transition-colors py-1">گالری و فروشگاه</button>
-        <button type="button" data-nav-page="استودیو تجسم روی دیوار" class="hover:text-salon-plaster transition-colors py-1">استودیو تجسم روی دیوار</button>
-        <button type="button" data-nav-page="جزئیات اثر" class="hover:text-salon-plaster transition-colors py-1">جزئیات اثر</button>
-        <button type="button" aria-current="page" class="text-salon-bronze font-medium border-b border-salon-bronze pb-1">سبد خرید و تسویه‌حساب</button>
+      <nav class="hidden md:flex items-center gap-7 text-[13px] text-salon-muted">
+        <a href="index.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">صفحه اصلی</a>
+        <a href="shop.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">گالری و فروشگاه</a>
+        <a href="studio.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">استودیو تجسم روی دیوار</a>
+        <a href="product.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">جزئیات اثر</a>
+        <a href="checkout.html" aria-current="page" class="text-salon-bronze font-medium border-b border-salon-bronze pb-1 whitespace-nowrap">سبد خرید و تسویه‌حساب</a>
       </nav>
 
       <div class="flex items-center gap-2 text-[11px] text-salon-muted">
@@ -244,7 +243,7 @@
               <div class="text-[11px] text-salon-bronze mb-2">پیش‌نمایش زنده کارت کتان ۳۰۰ گرم داخل بسته:</div>
               <div class="bg-[#F3EEE6] text-[#1C1B19] p-6 rounded-sm border border-[#C5A47E]/70 shadow-2xl">
                 <div class="border border-[#1C1B19]/15 p-6 flex flex-col items-center text-center gap-4 min-h-[250px] justify-between">
-                  <img src="assets/web/logo_light_full.jpg" alt="ARTEZONE" class="h-10 object-contain mix-blend-multiply" />
+                  <img src="assets/web_assets/logo_light_full.jpg" alt="ARTEZONE" class="h-10 object-contain mix-blend-multiply" />
                   <div class="flex flex-col gap-2 my-auto">
                     <div id="previewGiftTo" class="font-nastaliq-v2 text-2xl text-[#141413]">تقدیم با احترام</div>
                     <p id="previewGiftText" class="text-xs text-[#5A544C] leading-7 max-w-xs">
@@ -393,7 +392,7 @@
   <footer class="mt-12 border-t hairline bg-salon-surface/50">
     <div class="max-w-[1440px] mx-auto px-5 lg:px-10 py-7 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div class="flex items-center gap-3">
-        <img src="assets/web/logo_dark_full.jpg" alt="آرتزون" class="h-8 object-contain rounded-sm opacity-90" />
+        <img src="assets/web_assets/logo_dark_full.jpg" alt="آرتزون" class="h-8 object-contain rounded-sm opacity-90" />
         <span class="text-xs text-salon-muted">تسویه‌حساب اختصاصی آرتزون • نسخه وب نئومینیمال</span>
       </div>
       <div class="text-[11px] text-salon-muted">صفحه ۴ از مجموعه صفحات وب آرتزون</div>
@@ -414,7 +413,7 @@
         size: '۸۰×۸۰',
         frame: 'مشکی مات',
         price: 9400000,
-        thumb: 'assets/web/art1_main.jpg',
+        thumb: 'assets/web_assets/art1_main.jpg',
       },
       {
         id: 'halo-of-silence',
@@ -423,7 +422,7 @@
         size: '۶۰×۶۰',
         frame: 'چوب گردو',
         price: 6400000,
-        thumb: 'assets/web/art2_main.jpg',
+        thumb: 'assets/web_assets/art2_main.jpg',
       },
       {
         id: 'expanse-of-calm',
@@ -432,7 +431,7 @@
         size: '۱۲۰×۶۰',
         frame: 'برنز مات',
         price: 10900000,
-        thumb: 'assets/web/art3_main.jpg',
+        thumb: 'assets/web_assets/art3_main.jpg',
       },
     ];
 
@@ -792,43 +791,10 @@
       renderAll();
     });
 
-    document.querySelectorAll('[data-nav-page]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        showToast(`صفحه «${btn.dataset.navPage}» در پکیج چندصفحه‌ای نسخه وب موجود یا در صف ساخت است`);
-      });
+    // Navigation uses real multi-page href links.
     });
 
     renderAll();
   </script>
-
-<script>
-  (function wireMultiPageNavigation() {
-    const PAGE_ROUTES = {
-      'صفحه اصلی': 'index.html',
-      'گالری و فروشگاه': 'shop.html',
-      'استودیو تجسم روی دیوار': 'studio.html',
-      'جزئیات اثر': 'product.html',
-      'سبد خرید و تسویه‌حساب': 'checkout.html',
-      'داستان برند': 'index.html#craftCompare',
-      'سفارش اختصاصی': 'studio.html'
-    };
-
-    document.querySelectorAll('[data-nav-page]').forEach(btn => {
-      const target = PAGE_ROUTES[btn.dataset.navPage];
-      if (!target) return;
-      const clone = btn.cloneNode(true);
-      btn.parentNode.replaceChild(clone, btn);
-      clone.addEventListener('click', () => { window.location.href = target; });
-    });
-
-    const checkoutBtn = document.getElementById('btnCheckoutNext');
-    if (checkoutBtn) {
-      const clone = checkoutBtn.cloneNode(true);
-      checkoutBtn.parentNode.replaceChild(clone, checkoutBtn);
-      clone.addEventListener('click', () => { window.location.href = 'checkout.html'; });
-    }
-  })();
-</script>
-
 </body>
 </html>

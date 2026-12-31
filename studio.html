@@ -140,21 +140,20 @@
   <header class="sticky top-0 z-40 bg-salon-bg/90 backdrop-blur-md border-b hairline">
     <div class="max-w-[1600px] mx-auto px-5 lg:px-10 h-16 flex items-center justify-between gap-6">
       <!-- Brand -->
-      <div class="flex items-center gap-3.5 shrink-0">
-        <img src="assets/web/logo_dark_icon.png" alt="آرتزون" class="h-8 w-8 object-contain opacity-95" />
+      <a href="index.html" class="flex items-center gap-3.5 shrink-0 hover:opacity-90 transition-opacity">
+        <img src="assets/web_assets/logo_dark_icon.png" alt="آرتزون" class="h-8 w-8 object-contain opacity-95" />
         <div class="flex flex-col leading-none">
           <span class="text-sm font-medium tracking-[0.22em] text-salon-plaster">ARTEZONE</span>
           <span class="text-[11px] text-salon-muted mt-1">استودیو تجسم دیواری</span>
-        </div>
-      </div>
+        </div></a>
 
       <!-- Multi-page Web Architecture Nav -->
-      <nav class="hidden md:flex items-center gap-8 text-[13px] text-salon-muted">
-        <button type="button" data-nav-page="صفحه اصلی" class="hover:text-salon-plaster transition-colors py-1">صفحه اصلی</button>
-        <button type="button" data-nav-page="گالری و فروشگاه" class="hover:text-salon-plaster transition-colors py-1">گالری و فروشگاه</button>
-        <button type="button" aria-current="page" class="text-salon-bronze font-medium border-b border-salon-bronze pb-1">استودیو تجسم روی دیوار</button>
-        <button type="button" data-nav-page="داستان برند" class="hover:text-salon-plaster transition-colors py-1">داستان برند</button>
-        <button type="button" data-nav-page="سفارش اختصاصی" class="hover:text-salon-plaster transition-colors py-1">سفارش اختصاصی</button>
+      <nav class="hidden md:flex items-center gap-7 text-[13px] text-salon-muted">
+        <a href="index.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">صفحه اصلی</a>
+        <a href="shop.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">گالری و فروشگاه</a>
+        <a href="studio.html" aria-current="page" class="text-salon-bronze font-medium border-b border-salon-bronze pb-1 whitespace-nowrap">استودیو تجسم روی دیوار</a>
+        <a href="product.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">جزئیات اثر</a>
+        <a href="checkout.html" class="hover:text-salon-plaster transition-colors py-1 whitespace-nowrap">سبد خرید و تسویه‌حساب</a>
       </nav>
 
       <!-- Actions -->
@@ -233,7 +232,7 @@
         <!-- Live Interactive Wall Stage -->
         <div id="wallStage" class="relative w-full aspect-[4/3] sm:aspect-[16/11] bg-[#10100F] border hairline rounded-sm overflow-hidden select-none shadow-2xl">
           <!-- Room Background Image -->
-          <img id="roomBgImg" src="assets/rooms/room_01.jpg" alt="فضای دکوراسیون آرتزون" class="w-full h-full object-cover object-center transition-all duration-300" />
+          <img id="roomBgImg" src="assets/studio_assets/room_01.jpg" alt="فضای دکوراسیون آرتزون" class="w-full h-full object-cover object-center transition-all duration-300" />
 
           <!-- Ambient Lighting & Color Temp Overlay -->
           <div id="ambientLightOverlay" class="pointer-events-none absolute inset-0 transition-all duration-300"></div>
@@ -271,11 +270,11 @@
               <div id="artworkFrame" class="relative flex-1 overflow-hidden frame-matte-black bg-[#161514]" style="border-style: solid; border-width: 7px; padding: 0px;">
                 <div id="artworkMatInner" class="relative w-full h-full overflow-hidden">
                   <!-- Base Artwork Image (Active Color or Cream-Gold in Compare Mode) -->
-                  <img id="artworkImgPrimary" src="assets/web/cut_art1_gold.jpg" alt="تابلو پر طبیعی آرتزون" draggable="false" class="block w-full h-full object-cover pointer-events-none" />
+                  <img id="artworkImgPrimary" src="assets/web_assets/cut_art1_gold.jpg" alt="تابلو پر طبیعی آرتزون" draggable="false" class="block w-full h-full object-cover pointer-events-none" />
 
                   <!-- Compare Mode Secondary Layer (Bone-White clipped) -->
                   <div id="compareLayer" class="hidden absolute inset-0 overflow-hidden pointer-events-none">
-                    <img id="artworkImgSecondary" src="assets/web/cut_art1_white.jpg" alt="نسخه سفید استخوانی" draggable="false" class="block w-full h-full object-cover" />
+                    <img id="artworkImgSecondary" src="assets/web_assets/cut_art1_white.jpg" alt="نسخه سفید استخوانی" draggable="false" class="block w-full h-full object-cover" />
                   </div>
 
                   <!-- Compare Mode Divider Line -->
@@ -291,7 +290,7 @@
               <!-- Secondary Shadow-Box Frame (Dual Side-by-Side Mode) -->
               <div id="artworkFrame2" class="hidden relative flex-1 overflow-hidden frame-matte-black bg-[#161514]" style="border-style: solid; border-width: 7px; padding: 0px;">
                 <div id="artworkMatInner2" class="relative w-full h-full overflow-hidden">
-                  <img id="artworkImgDual2" src="assets/web/cut_art2_white.jpg" alt="تابلو دوم برای مقایسه کنار هم" draggable="false" class="block w-full h-full object-cover pointer-events-none" />
+                  <img id="artworkImgDual2" src="assets/web_assets/cut_art2_white.jpg" alt="تابلو دوم برای مقایسه کنار هم" draggable="false" class="block w-full h-full object-cover pointer-events-none" />
                 </div>
                 <div class="pointer-events-none absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.03] to-white/[0.08]"></div>
               </div>
@@ -595,8 +594,8 @@
         aspect: 1, // square
         defaultColor: 'cream-gold',
         images: {
-          'cream-gold': 'assets/web/cut_art1_gold.jpg',
-          'bone-white': 'assets/web/cut_art1_white.jpg',
+          'cream-gold': 'assets/web_assets/cut_art1_gold.jpg',
+          'bone-white': 'assets/web_assets/cut_art1_white.jpg',
         },
         sizes: [
           { label: '۶۰×۶۰', wCm: 60, hCm: 60, price: 6800000, scalePct: 24, sofaHint: 'مناسب دیوارهای جمع‌وجور یا کنسول' },
@@ -611,8 +610,8 @@
         aspect: 1,
         defaultColor: 'bone-white',
         images: {
-          'cream-gold': 'assets/web/cut_art2_gold.jpg',
-          'bone-white': 'assets/web/cut_art2_white.jpg',
+          'cream-gold': 'assets/web_assets/cut_art2_gold.jpg',
+          'bone-white': 'assets/web_assets/cut_art2_white.jpg',
         },
         sizes: [
           { label: '۶۰×۶۰', wCm: 60, hCm: 60, price: 6400000, scalePct: 24, sofaHint: 'مناسب کنار آباژور یا فضای مطالعه' },
@@ -627,8 +626,8 @@
         aspect: 2, // 2:1 horizontal
         defaultColor: 'bone-white',
         images: {
-          'cream-gold': 'assets/web/cut_art3_gold.jpg',
-          'bone-white': 'assets/web/cut_art3_white.jpg',
+          'cream-gold': 'assets/web_assets/cut_art3_gold.jpg',
+          'bone-white': 'assets/web_assets/cut_art3_white.jpg',
         },
         sizes: [
           { label: '۱۰۰×۵۰', wCm: 100, hCm: 50, price: 8200000, scalePct: 38, sofaHint: 'مناسب مبل ۲ نفره و بالای تخت' },
@@ -639,26 +638,26 @@
     ];
 
     const ROOMS = [
-      { id: 1, name: 'سالن ۰۱ — مینیمال زغالی', cat: 'minimal', src: 'assets/rooms/room_01.jpg' },
-      { id: 2, name: 'سالن ۰۲ — مبل بوکله و آباژور برنز', cat: 'minimal', src: 'assets/rooms/room_02.jpg' },
-      { id: 3, name: 'سالن ۰۳ — کنسول گردو و نور گرم', cat: 'warm', src: 'assets/rooms/room_03.jpg' },
-      { id: 4, name: 'سالن ۰۴ — مخمل تیره و چراغ پایه بلند', cat: 'luxury', src: 'assets/rooms/room_04.jpg' },
-      { id: 5, name: 'سالن ۰۵ — معماری مدرن مات', cat: 'minimal', src: 'assets/rooms/room_05.jpg' },
-      { id: 6, name: 'سالن ۰۶ — چرم قهوه‌ای و آباژور کتان', cat: 'warm', src: 'assets/rooms/room_06.jpg' },
-      { id: 7, name: 'سالن ۰۷ — گالری شب و نور مخفی', cat: 'luxury', src: 'assets/rooms/room_07.jpg' },
-      { id: 8, name: 'سالن ۰۸ — مینیمال سنگی و برنز', cat: 'minimal', src: 'assets/rooms/room_08.jpg' },
-      { id: 9, name: 'سالن ۰۹ — نشیمن لوکس خاکستری', cat: 'luxury', src: 'assets/rooms/room_09.jpg' },
-      { id: 10, name: 'سالن ۱۰ — آباژور آرک و مبل کرم', cat: 'warm', src: 'assets/rooms/room_10.jpg' },
-      { id: 11, name: 'سالن ۱۱ — دیوار گچی بافت‌دار', cat: 'minimal', src: 'assets/rooms/room_11.jpg' },
-      { id: 12, name: 'سالن ۱۲ — مخمل زیتونی تیره', cat: 'luxury', src: 'assets/rooms/room_12.jpg' },
-      { id: 13, name: 'سالن ۱۳ — چوب تیره و چراغ مجسمه‌ای', cat: 'warm', src: 'assets/rooms/room_13.jpg' },
-      { id: 14, name: 'سالن ۱۴ — فضای مدرن تک‌رنگ', cat: 'minimal', src: 'assets/rooms/room_14.jpg' },
-      { id: 15, name: 'سالن ۱۵ — آباژور طلایی و مبل مخمل', cat: 'luxury', src: 'assets/rooms/room_15.jpg' },
-      { id: 16, name: 'سالن ۱۶ — نشیمن گرم نئوکلاسیک', cat: 'warm', src: 'assets/rooms/room_16.jpg' },
-      { id: 17, name: 'سالن ۱۷ — گالری خصوصی سنگ و چوب', cat: 'warm', src: 'assets/rooms/room_17.jpg' },
-      { id: 18, name: 'سالن ۱۸ — مبل کم‌ارتفاع ژاپنی-مدرن', cat: 'minimal', src: 'assets/rooms/room_18.jpg' },
-      { id: 19, name: 'سالن ۱۹ — لوکس شبانه با نور ملایم', cat: 'luxury', src: 'assets/rooms/room_19.jpg' },
-      { id: 20, name: 'سالن ۲۰ — استودیو معماری آرتزون', cat: 'luxury', src: 'assets/rooms/room_20.jpg' },
+      { id: 1, name: 'سالن ۰۱ — مینیمال زغالی', cat: 'minimal', src: 'assets/studio_assets/room_01.jpg' },
+      { id: 2, name: 'سالن ۰۲ — مبل بوکله و آباژور برنز', cat: 'minimal', src: 'assets/studio_assets/room_02.jpg' },
+      { id: 3, name: 'سالن ۰۳ — کنسول گردو و نور گرم', cat: 'warm', src: 'assets/studio_assets/room_03.jpg' },
+      { id: 4, name: 'سالن ۰۴ — مخمل تیره و چراغ پایه بلند', cat: 'luxury', src: 'assets/studio_assets/room_04.jpg' },
+      { id: 5, name: 'سالن ۰۵ — معماری مدرن مات', cat: 'minimal', src: 'assets/studio_assets/room_05.jpg' },
+      { id: 6, name: 'سالن ۰۶ — چرم قهوه‌ای و آباژور کتان', cat: 'warm', src: 'assets/studio_assets/room_06.jpg' },
+      { id: 7, name: 'سالن ۰۷ — گالری شب و نور مخفی', cat: 'luxury', src: 'assets/studio_assets/room_07.jpg' },
+      { id: 8, name: 'سالن ۰۸ — مینیمال سنگی و برنز', cat: 'minimal', src: 'assets/studio_assets/room_08.jpg' },
+      { id: 9, name: 'سالن ۰۹ — نشیمن لوکس خاکستری', cat: 'luxury', src: 'assets/studio_assets/room_09.jpg' },
+      { id: 10, name: 'سالن ۱۰ — آباژور آرک و مبل کرم', cat: 'warm', src: 'assets/studio_assets/room_10.jpg' },
+      { id: 11, name: 'سالن ۱۱ — دیوار گچی بافت‌دار', cat: 'minimal', src: 'assets/studio_assets/room_11.jpg' },
+      { id: 12, name: 'سالن ۱۲ — مخمل زیتونی تیره', cat: 'luxury', src: 'assets/studio_assets/room_12.jpg' },
+      { id: 13, name: 'سالن ۱۳ — چوب تیره و چراغ مجسمه‌ای', cat: 'warm', src: 'assets/studio_assets/room_13.jpg' },
+      { id: 14, name: 'سالن ۱۴ — فضای مدرن تک‌رنگ', cat: 'minimal', src: 'assets/studio_assets/room_14.jpg' },
+      { id: 15, name: 'سالن ۱۵ — آباژور طلایی و مبل مخمل', cat: 'luxury', src: 'assets/studio_assets/room_15.jpg' },
+      { id: 16, name: 'سالن ۱۶ — نشیمن گرم نئوکلاسیک', cat: 'warm', src: 'assets/studio_assets/room_16.jpg' },
+      { id: 17, name: 'سالن ۱۷ — گالری خصوصی سنگ و چوب', cat: 'warm', src: 'assets/studio_assets/room_17.jpg' },
+      { id: 18, name: 'سالن ۱۸ — مبل کم‌ارتفاع ژاپنی-مدرن', cat: 'minimal', src: 'assets/studio_assets/room_18.jpg' },
+      { id: 19, name: 'سالن ۱۹ — لوکس شبانه با نور ملایم', cat: 'luxury', src: 'assets/studio_assets/room_19.jpg' },
+      { id: 20, name: 'سالن ۲۰ — استودیو معماری آرتزون', cat: 'luxury', src: 'assets/studio_assets/room_20.jpg' },
     ];
 
     const FRAME_META = {
@@ -1584,53 +1583,13 @@
       showToast('مشخصات کامل برای ارسال در واتساپ یا اینستاگرام کپی شد');
     }
 
-    document.getElementById('btnCheckoutNext').addEventListener('click', () => {
-      if (state.cart.length === 0) {
-        showToast('ابتدا یک اثر به سبد خرید اضافه کنید');
-        return;
-      }
-      document.getElementById('cartDrawerBackdrop').classList.add('hidden');
-      showToast('صفحه اختصاصی تسویه‌حساب در مراحل بعدی همین پروژه ساخته می‌شود');
-    });
+    document.getElementById('btnCheckoutNext').addEventListener('click', () => { window.location.href = 'checkout.html'; });
 
-    document.querySelectorAll('[data-nav-page]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        showToast(`صفحه «${btn.dataset.navPage}» در پله بعدی پروژه وب ساخته می‌شود`);
-      });
+    // Navigation uses real multi-page href links.
     });
 
     // Init
     renderAll();
   </script>
-
-<script>
-  (function wireMultiPageNavigation() {
-    const PAGE_ROUTES = {
-      'صفحه اصلی': 'index.html',
-      'گالری و فروشگاه': 'shop.html',
-      'استودیو تجسم روی دیوار': 'studio.html',
-      'جزئیات اثر': 'product.html',
-      'سبد خرید و تسویه‌حساب': 'checkout.html',
-      'داستان برند': 'index.html#craftCompare',
-      'سفارش اختصاصی': 'studio.html'
-    };
-
-    document.querySelectorAll('[data-nav-page]').forEach(btn => {
-      const target = PAGE_ROUTES[btn.dataset.navPage];
-      if (!target) return;
-      const clone = btn.cloneNode(true);
-      btn.parentNode.replaceChild(clone, btn);
-      clone.addEventListener('click', () => { window.location.href = target; });
-    });
-
-    const checkoutBtn = document.getElementById('btnCheckoutNext');
-    if (checkoutBtn) {
-      const clone = checkoutBtn.cloneNode(true);
-      checkoutBtn.parentNode.replaceChild(clone, checkoutBtn);
-      clone.addEventListener('click', () => { window.location.href = 'checkout.html'; });
-    }
-  })();
-</script>
-
 </body>
 </html>
